@@ -213,12 +213,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -248,12 +242,6 @@
                     "strong": "Review BUN"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -377,84 +365,347 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "TIPS creation"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "TIPS creation"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the route:"
+                      },
+                      " review cross-sectional imaging, then choose the hepatic vein, portal target, and backup strategy."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain venous access:"
+                      },
+                      " use right IJ access in most cases; obtain a second venous access if needed for IVUS."
+                    ],
+                    [
+                      {
+                        "strong": "3. Record systemic pressures:"
+                      },
+                      " document right atrial and free hepatic vein or IVC pressures before creating the shunt."
+                    ],
+                    [
+                      {
+                        "strong": "4. Select the hepatic vein:"
+                      },
+                      " advance the TIPS set into the chosen vein and perform venography to confirm position and patency."
+                    ],
+                    [
+                      {
+                        "strong": "5. Align the puncture:"
+                      },
+                      " orient the needle toward the planned portal branch using fluoroscopy plus US, IVUS, CO2, or another available targeting method."
+                    ],
+                    [
+                      {
+                        "strong": "6. Access the portal vein:"
+                      },
+                      " use controlled needle passes and confirm true portal position before advancing the wire or dilating the tract."
+                    ],
+                    [
+                      {
+                        "strong": "7. Secure portal access:"
+                      },
+                      " advance a catheter and stable wire into the main portal vein, SMV, or splenic vein, then perform portography."
+                    ],
+                    [
+                      {
+                        "strong": "8. Measure the baseline gradient:"
+                      },
+                      " record portal pressure and calculate the portosystemic gradient against the free hepatic vein or IVC pressure."
+                    ],
+                    [
+                      {
+                        "strong": "9. Size the tract:"
+                      },
+                      " measure the hepatic-to-portal course and mark portal and hepatic landing zones before stent deployment."
+                    ],
+                    [
+                      {
+                        "strong": "10. Create the shunt:"
+                      },
+                      " dilate as needed and deploy a controlled-expansion covered stent across the intrahepatic tract."
+                    ],
+                    [
+                      {
+                        "strong": "11. Optimize flow:"
+                      },
+                      " balloon incrementally and remeasure after expansion. For variceal bleeding, target a portosystemic gradient <12 mmHg or a 50-60% reduction. For ascites, start with an 8 mm shunt and reassess clinical response; do not chase a universal 8 mmHg pressure target."
+                    ],
+                    [
+                      {
+                        "strong": "12. Complete the study:"
+                      },
+                      " assess shunt inflow and outflow, embolize persistent high-risk varices when indicated, and exclude extravasation before removing access."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the route:"
-                  },
-                  " review cross-sectional imaging, then choose the hepatic vein, portal target, and backup strategy."
-                ],
-                [
-                  {
-                    "strong": "2. Obtain venous access:"
-                  },
-                  " use right IJ access in most cases; obtain a second venous access if needed for IVUS."
-                ],
-                [
-                  {
-                    "strong": "3. Record systemic pressures:"
-                  },
-                  " document right atrial and free hepatic vein or IVC pressures before creating the shunt."
-                ],
-                [
-                  {
-                    "strong": "4. Select the hepatic vein:"
-                  },
-                  " advance the TIPS set into the chosen vein and perform venography to confirm position and patency."
-                ],
-                [
-                  {
-                    "strong": "5. Align the puncture:"
-                  },
-                  " orient the needle toward the planned portal branch using fluoroscopy plus US, IVUS, CO2, or another available targeting method."
-                ],
-                [
-                  {
-                    "strong": "6. Access the portal vein:"
-                  },
-                  " use controlled needle passes and confirm true portal position before advancing the wire or dilating the tract."
-                ],
-                [
-                  {
-                    "strong": "7. Secure portal access:"
-                  },
-                  " advance a catheter and stable wire into the main portal vein, SMV, or splenic vein, then perform portography."
-                ],
-                [
-                  {
-                    "strong": "8. Measure the baseline gradient:"
-                  },
-                  " record portal pressure and calculate the portosystemic gradient against the free hepatic vein or IVC pressure."
-                ],
-                [
-                  {
-                    "strong": "9. Size the tract:"
-                  },
-                  " measure the hepatic-to-portal course and mark portal and hepatic landing zones before stent deployment."
-                ],
-                [
-                  {
-                    "strong": "10. Create the shunt:"
-                  },
-                  " dilate as needed and deploy a controlled-expansion covered stent across the intrahepatic tract."
-                ],
-                [
-                  {
-                    "strong": "11. Optimize flow:"
-                  },
-                  " balloon incrementally and remeasure after each expansion. For variceal bleeding, a common goal is a post-TIPS gradient <12 mmHg or at least a 20% reduction; ascites treatment often targets about 8 mmHg, but the ideal endpoint is patient-specific."
-                ],
-                [
-                  {
-                    "strong": "12. Complete the study:"
-                  },
-                  " assess shunt inflow and outflow, embolize persistent high-risk varices when indicated, and exclude extravasation before removing access."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Access: ultrasound, 21G micropuncture needle, 0.018-inch wire, 4/5 Fr transitional dilator; right IJ working access.",
+                    "Anesthesia/prep: lidocaine 1% (10 mg/mL), 27-30G skin needle and longer 22G infiltration needle; chlorhexidine-alcohol, full sterile barrier, probe cover and sterile gel.",
+                    "Hepatic selection: 5 Fr Multipurpose, Cobra or angled catheter, usually 65-100 cm; 0.035-inch Bentson or hydrophilic Glidewire.",
+                    "Portal access options: Rosch-Uchida RUPS-100 (10 Fr x 40 cm sheath, 14G stiffening cannula, 0.038-inch trocar stylet) or Ring/Colapinto-type set (16G needle, 10 Fr system). These are different assemblies, not interchangeable needle sizes.",
+                    "Support: 0.035-inch Amplatz Super Stiff wire, 260 cm exchange length; 5 Fr angled catheter and calibrated pigtail for portal work/measurement.",
+                    "Imaging: transabdominal ultrasound; ICE AcuNav 8 Fr x 90 cm or 10 Fr version; alternatively IVUS Visions PV .035 (8.2 Fr transducer, 90 cm). Separate femoral venous sheath sized to the selected probe.",
+                    "Dilation: 6 mm angioplasty balloon for initial tract passage; 8, 9 and 10 mm balloons for controlled shunt expansion; inflation device.",
+                    "Stent-graft: VIATORR controlled expansion, 10 Fr delivery sheath, 0.035-inch wire; 4-8 cm covered segment plus 2 cm uncovered portal segment. Diameter range is model-specific: 8-10 mm or newer 6-10 mm.",
+                    "Hemodynamics: flushed pressure tubing/manifold, transducer and saline; record mean pressures in mmHg. Embolization catheter, coils/plugs available for selected persistent varices."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Setup and hepatic access"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Plan the actual tract:"
+                      },
+                      " Review contrast CT/MRI for portal patency, hepatic vein geometry, portal bifurcation, tumor and dilated ducts. Usual route: right IJ -> right hepatic vein -> intrahepatic right portal branch. Identify a tract that avoids the capsule, hepatic artery and bile ducts; portal thrombosis/cavernoma requires a separate recanalization plan."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and access:"
+                      },
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place full sterile drapes. Use cap, mask, sterile gown/gloves, sterile probe cover and gel. Infiltrate lidocaine; obtain right IJ access with the 21G/0.018-inch micropuncture system. Prep a femoral venous site when using intravascular ultrasound guidance."
+                    ],
+                    [
+                      {
+                        "strong": "3. Record systemic pressures:"
+                      },
+                      " Advance a 5 Fr catheter through the SVC/right atrium into the IVC under fluoro; do not loop the wire in the ventricle. Record mean right atrial and IVC/free hepatic pressures. Zero the transducer at the patient reference level, flush/de-air tubing and use stable end-expiratory readings. Unexpectedly high right atrial pressure requires cardiopulmonary reassessment before shunting."
+                    ],
+                    [
+                      {
+                        "strong": "4. Select the hepatic vein:"
+                      },
+                      " Use the 5 Fr angled catheter and 0.035-inch wire to select the right hepatic vein; perform a gentle venogram. Exchange onto a supported wire and advance the 10 Fr TIPS sheath/cannula assembly into the vein. Keep the needle retracted while repositioning the assembly."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Portal targeting: ICE versus IVUS"
+                },
+                {
+                  "type": "table",
+                  "header": [
+                    "Method",
+                    "What the resident needs to know"
+                  ],
+                  "rows": [
+                    [
+                      "ICE (AcuNav)",
+                      "Steerable, side-firing longitudinal sector image with Doppler; usually positioned in the intrahepatic IVC via separate femoral access. Rotate/steer to show hepatic vein, portal branch and the needle path together. Often called IVUS-guided TIPS, but this is an ICE probe."
+                    ],
+                    [
+                      "IVUS (Visions PV .035)",
+                      "360-degree cross-sectional vascular image over a 0.035-inch wire. Translate/rotate the imaging plane to identify the portal target; it is not the same longitudinal view as ICE. The 8.2 Fr transducer is larger than its 7 Fr shaft."
+                    ],
+                    [
+                      "Transabdominal US / wedged portography",
+                      "External US can show the puncture directly. Wedged hepatic venography, including CO2 portography, can outline portal anatomy but does not provide continuous needle-tip visualization. Neither a 2D roadmap nor a skin marker establishes safe depth."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Portal puncture and baseline measurements"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "5. Align before puncturing:"
+                      },
+                      " Show the selected intrahepatic portal branch and hepatic vein in the same ultrasound plane. The right portal target is commonly anterior/caudal to the right hepatic vein, but use the patient image, not a fixed clock-face angle. Identify the needle tip rather than mistaking the shaft for the tip."
+                    ],
+                    [
+                      {
+                        "strong": "6. Enter the portal branch:"
+                      },
+                      " Advance the selected TIPS needle assembly in controlled passes under imaging. With Rosch-Uchida, remove the trocar after the pass and gently aspirate through the catheter; a small contrast injection confirms portal opacification. Blood return alone is not proof of portal access. Capsular, biliary or arterial entry: stop; do not dilate."
+                    ],
+                    [
+                      {
+                        "strong": "7. Secure intraluminal access:"
+                      },
+                      " Pass a 0.035-inch hydrophilic wire into the main portal vein, then SMV or splenic vein. Advance a 5 Fr catheter over it and confirm a free intraluminal course with portography. Exchange to a 260 cm stiff support wire with an atraumatic tip parked in a large portal tributary; do not force the wire into a peripheral branch."
+                    ],
+                    [
+                      {
+                        "strong": "8. Measure portal pressure:"
+                      },
+                      " With the catheter freely in the main portal vein, record mean portal pressure and repeat the systemic reference. Portosystemic gradient = portal mean minus IVC/free hepatic mean; document the reference and use the same one afterward. Right atrial pressure is useful for cardiac assessment but is not interchangeable with IVC pressure. HVPG (wedged minus free hepatic pressure) is a different measurement."
+                    ],
+                    [
+                      {
+                        "strong": "9. Measure the covered length:"
+                      },
+                      " Use calibrated catheter markers/fluoro to measure from portal entry through the liver tract to the hepatic vein-IVC junction. Choose the covered length for that entire span; the separate 2 cm bare portal segment is not additional tract coverage. Preserve the main portal bifurcation and avoid projecting the hepatic end unnecessarily into the IVC/right atrium."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Tract dilation and stent deployment"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "10. Dilate only after confirmation:"
+                      },
+                      " Maintain the stiff portal wire. Predilate the parenchymal tract with a 6 mm balloon as needed to advance the delivery sheath into the portal vein. Keep both balloon ends within the intended tract; resistance should trigger a wire/tract check, not forceful sheath advancement."
+                    ],
+                    [
+                      {
+                        "strong": "11. Set the portal end:"
+                      },
+                      " Advance the stent delivery system through the sheath into the portal vein. For VIATORR, expose the 2 cm uncovered portal segment first by withdrawing the sheath. Position the covered/uncovered junction at the portal vein-parenchymal entry, with the bare segment intraluminal; do not pull the bare segment into the tract."
+                    ],
+                    [
+                      {
+                        "strong": "12. Release the covered segment:"
+                      },
+                      " Confirm that the covered segment reaches the hepatic vein-IVC junction before irreversible release. Fully clear the sheath from the covered segment, then deploy using the selected device release mechanism. Maintain wire access. Do not attempt to recapture/resheath a partially deployed VIATORR."
+                    ],
+                    [
+                      {
+                        "strong": "13. Expand deliberately:"
+                      },
+                      " Common initial diameter: 8 mm with a controlled-expansion device. Balloon the covered shunt, then reassess flow and pressures before further dilation. Do not automatically take every TIPS to 10 mm. Match the balloon to the implanted model; smaller initial diameters require a device designed for them."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Final hemodynamics and completion"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "14. Remeasure correctly:"
+                      },
+                      " Move the delivery sheath out of the shunt lumen before measuring so it does not create a false obstruction. Repeat mean portal and IVC/free hepatic pressures with the same zero, respiratory phase and systemic reference. Record actual values and calculated gradient, not just a percent reduction."
+                    ],
+                    [
+                      {
+                        "strong": "15. Use the indication-specific endpoint:"
+                      },
+                      " Variceal bleeding: gradient <12 mmHg or 50-60% reduction from baseline. Ascites/hydrothorax: start at 8 mm and assess clinical response; staged expansion to 9 then 10 mm can be considered at approximately 6-week intervals. There is no universal 8 mmHg target for ascites. Excessive decompression increases encephalopathy/cardiac risk."
+                    ],
+                    [
+                      {
+                        "strong": "16. Check inflow, outflow and varices:"
+                      },
+                      " Completion portography: brisk portal-to-shunt flow, full tract coverage, no outflow stenosis, kink or extravasation. Persistent variceal filling, particularly gastric/ectopic collaterals, may require selective embolization; it is not an automatic treatment of every collateral. Remeasure after additional dilation or embolization."
+                    ],
+                    [
+                      {
+                        "strong": "17. Finish with a reproducible record:"
+                      },
+                      " Save final portography and pressure tracings. Document portal/systemic means before and after, final gradient, stent diameter/covered length, embolics and any puncture complication. Remove access with hemostasis. New hypotension, abdominal pain or falling hemoglobin requires evaluation for hemorrhage; rising right-sided pressures/oxygen need suggests cardiac overload."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "North American practice-based recommendations: hemodynamics and staged dilation",
+                          "href": "https://doi.org/10.1016/j.cgh.2021.07.018"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "AASLD guidance: TIPS and variceal embolization",
+                          "href": "https://doi.org/10.1097/HEP.0000000000000530"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "ICE-guided TIPS: operator technique",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540636/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook Rosch-Uchida specifications",
+                          "href": "https://www.cookmedical.com/products/ir_rups_webds/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook Ring/Colapinto access system",
+                          "href": "https://www.cookmedical.com/products/ir_rtps_webds/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Gore VIATORR sizing and current instructions",
+                          "href": "https://www.goremedical.com/node/981"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Philips Visions PV .035 specifications",
+                          "href": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20171229/52eb07cff8b9421ab417a8580150af43.pdf"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

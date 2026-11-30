@@ -215,18 +215,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " available studies for filter tilt/hook position, trapped thrombus, and strut penetration or fracture."
@@ -236,12 +224,6 @@
                     "strong": "Review type of filter"
                   },
                   " and dwell time."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -343,36 +325,163 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm removal is appropriate"
+                      },
+                      " and review filter type, dwell time, and available imaging for complexity."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain access and perform cavography"
+                      },
+                      " to assess thrombus and filter position before retrieval."
+                    ],
+                    [
+                      {
+                        "strong": "3. Capture the retrieval hook"
+                      },
+                      " and collapse the filter into the sheath under fluoroscopy, following device instructions."
+                    ],
+                    [
+                      {
+                        "strong": "4. Remove and inspect"
+                      },
+                      " for an intact filter; check completion cavography for injury, then obtain access-site hemostasis."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm removal is appropriate"
-                  },
-                  " and review filter type, dwell time, and available imaging for complexity."
-                ],
-                [
-                  {
-                    "strong": "2. Obtain access and perform cavography"
-                  },
-                  " to assess thrombus and filter position before retrieval."
-                ],
-                [
-                  {
-                    "strong": "3. Capture the retrieval hook"
-                  },
-                  " and collapse the filter into the sheath under fluoroscopy, following device instructions."
-                ],
-                [
-                  {
-                    "strong": "4. Remove and inspect"
-                  },
-                  " for an intact filter; check completion cavography for injury, then obtain access-site hemostasis."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Access: ultrasound with sterile cover/gel; 21G micropuncture needle, 0.018-inch wire, 4-5 Fr introducer.",
+                    "Working wire: 0.035-inch Bentson, exchange length; catheter-assisted passage when needed.",
+                    "Imaging: 5 Fr pigtail/flush catheter; fluoroscopy, contrast, saline, syringes, tubing.",
+                    "Retrieval: compatible loop snare, commonly 15-25 mm; matched coaxial retrieval sheaths, commonly 9-11 Fr inner diameter.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); syringe, 27-30G skin needle.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, #11 blade, gauze, dressing.",
+                    "Complex retrieval: separate planned setup and experienced operator; not an unplanned escalation from routine snaring."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Standard superior-hook snare retrieval"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm device and difficulty:"
+                      },
+                      " review filter identity, implantation report, dwell time, indication resolution, and anticoagulation plan. Review imaging for hook embedment, marked tilt, penetration, fracture, and caval thrombosis. These findings require a complex-retrieval plan; some filters require a different retrieval direction or are not routinely retrievable."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain right IJ access:"
+                      },
+                      " for a standard superior retrieval hook, right IJ provides the straightest approach. Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Infiltrate lidocaine 1% (10 mg/mL), access under ultrasound, and exchange through the micropuncture set to a 0.035-inch wire."
+                    ],
+                    [
+                      {
+                        "strong": "3. Perform pre-retrieval cavography:"
+                      },
+                      " under fluoroscopy, carefully pass the wire/catheter beside the filter without threading through or entangling the struts. Position the flush catheter below the filter. Assess trapped thrombus, caval patency, hook position, and tilt. Significant clot means defer routine retrieval and reassess treatment; do not drag clot out with the filter."
+                    ],
+                    [
+                      {
+                        "strong": "4. Position the retrieval sheath:"
+                      },
+                      " place the compatible coaxial system over the wire with its tip just cephalad to the hook, leaving room to open the snare. Remove dilator/wire as required for the kit; aspirate, flush, and de-air. Center the sheath on the filter axis rather than approaching the hook obliquely."
+                    ],
+                    [
+                      {
+                        "strong": "5. Capture the hook:"
+                      },
+                      " open the loop above the apex, advance around the retrieval hook, and close securely. Confirm capture in an additional projection if uncertain. Capture the designated hook, not a strut; maintain gentle tension without pulling the filter cranially."
+                    ],
+                    [
+                      {
+                        "strong": "6. Collapse into the sheath:"
+                      },
+                      " hold the captured hook stable and advance the retrieval sheath coaxially over the filter under fluoroscopy. The sheath releases the anchors; do not extract by traction alone. With a dual-sheath kit, collapse within the designated inner sheath, then cover fully with the outer sheath. Stop for persistent resistance, caval tenting, sheath buckling, or filter distortion—do not force an embedded filter."
+                    ],
+                    [
+                      {
+                        "strong": "7. Remove and inspect:"
+                      },
+                      " once all struts are contained, withdraw the filter/snare assembly using the kit sequence while retaining sheath access for completion imaging. Inspect the device against its expected configuration; account for every strut and the hook. A suspected missing component requires imaging and a retrieval plan."
+                    ],
+                    [
+                      {
+                        "strong": "8. Check the cava and finish:"
+                      },
+                      " perform completion cavography for extravasation, dissection, residual thrombus, or stenosis. Preserve access and escalate immediately if injury is seen. If satisfactory, remove the sheath, compress the neck site, and dress. Document complete removal, complications, and the ongoing anticoagulation plan."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Stop routine retrieval for"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Significant filter thrombus or occluded cava.",
+                    "Embedded hook, resistant anchors, severe tilt, or fractured components.",
+                    "Unexpected pain, caval tenting, extravasation, or device deformation."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Denali device-specific snare retrieval instructions",
+                          "href": "https://static.bd.com/assets/product/Documents/Peripheral%20Intervention%20%28PI%29/BDPI_Denali_BAW5410500R6_Femoral_IFU.pdf"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook device-specific retrieval instructions",
+                          "href": "https://ifu.cookmedical.com/data/IFU_PDF/I-IGTCFS-425-05EN.PDF"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

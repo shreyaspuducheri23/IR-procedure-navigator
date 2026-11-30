@@ -197,12 +197,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -224,12 +218,6 @@
                     "strong": "Confirm antibiotics:"
                   },
                   " review current agent, culture coverage, and dose timing before manipulation."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -367,50 +355,233 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Plan right- or left-sided access"
-                  },
-                  " based on the ducts requiring drainage and a safe imaging window, then access a peripheral intrahepatic duct with ultrasound and fluoroscopic guidance."
-                ],
-                [
-                  {
-                    "strong": "2. Perform cholangiography"
-                  },
-                  " to define ductal anatomy and the obstruction."
-                ],
-                [
-                  {
-                    "strong": "3. Advance the wire and catheter centrally"
-                  },
-                  " toward the obstruction."
-                ],
-                [
-                  {
-                    "strong": "4. Cross the obstruction"
-                  },
-                  " into the distal CBD and duodenum when possible."
-                ],
-                [
-                  {
-                    "strong": "5. Dilate the tract"
-                  },
-                  " as needed."
-                ],
-                [
-                  {
-                    "strong": "6. Place an external or internal-external drain"
-                  },
-                  " with the side holes appropriately positioned."
-                ],
-                [
-                  {
-                    "strong": "7. Confirm drainage and secure the catheter."
-                  },
-                  ""
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Plan right- or left-sided access"
+                      },
+                      " based on the ducts requiring drainage and a safe imaging window, then access a peripheral intrahepatic duct with ultrasound and fluoroscopic guidance."
+                    ],
+                    [
+                      {
+                        "strong": "2. Perform cholangiography"
+                      },
+                      " to define ductal anatomy and the obstruction."
+                    ],
+                    [
+                      {
+                        "strong": "3. Advance the wire and catheter centrally"
+                      },
+                      " toward the obstruction."
+                    ],
+                    [
+                      {
+                        "strong": "4. Cross the obstruction"
+                      },
+                      " into the distal CBD and duodenum when possible."
+                    ],
+                    [
+                      {
+                        "strong": "5. Dilate the tract"
+                      },
+                      " as needed."
+                    ],
+                    [
+                      {
+                        "strong": "6. Place an external or internal-external drain"
+                      },
+                      " with the side holes appropriately positioned."
+                    ],
+                    [
+                      {
+                        "strong": "7. Confirm drainage and secure the catheter."
+                      },
+                      ""
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "callout",
+                  "variant": "caution",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "items": [
+                        "Contrast: small-volume, gentle injections only. Avoid overdistending the gallbladder/biliary tree; raised pressure can provoke bacteremia, cholangitis, or sepsis.",
+                        "Internal-external drain with distal holes in bowel: do not aspirate through it; this can draw enteric contents into the biliary tree and increase cholangitis risk. Obtain an initial bile sample before establishing bowel communication."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: ultrasound with Doppler, sterile cover/gel; fluoroscopy and DSA.",
+                    "Access: 21-22G Chiba needle; matched 0.018-inch wire and 4-6 Fr transitional access set (Neff/AccuStick).",
+                    "Crossing: 0.035-inch angled Glidewire; 4-5 Fr angled catheter (Kumpe).",
+                    "Support: 0.035-inch Amplatz stiff wire, soft tip; exchange length for the chosen catheter.",
+                    "Drain: dedicated internal-external biliary catheter, commonly 8.5 or 10.2 Fr; matched dilators and flexible stiffening cannula.",
+                    "Injection: contrast, saline, 5-10 mL syringes, stopcock, extension tubing; sterile bile specimen container.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin needle and longer deep-infiltration needle.",
+                    "Securement: #11 blade, 2-0 Prolene, needle driver, scissors; gravity bag and dressing.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Choose the system that needs drainage; both routes are transhepatic",
+                  "header": [
+                    "Route",
+                    "Target and key points"
+                  ],
+                  "rows": [
+                    [
+                      "Right intercostal/subcostal",
+                      "Peripheral right duct, often segment VI/VII. Map pleura and bowel; enter above the rib to avoid the intercostal bundle. Avoid a transpleural path."
+                    ],
+                    [
+                      "Left subxiphoid/epigastric",
+                      "Peripheral segment III duct commonly targeted. Exclude stomach/colon in the tract; account for respiratory motion and the angle into the hilum."
+                    ],
+                    [
+                      "Hilar obstruction",
+                      "Check which sectors communicate. Plan drainage of viable liver; one catheter may not drain isolated right/left systems. Avoid opacifying ducts you cannot drain."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Fresh transhepatic biliary drain placement"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Plan access:"
+                      },
+                      " review CT/MRCP for obstruction level, communicating ducts, liver atrophy, ascites, and a safe right/left window. Confirm antibiotic coverage before puncture. In cholangitis, prioritize decompression over prolonged attempts to cross."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. With lidocaine 1% (10 mg/mL), raise a skin wheal and infiltrate to the hepatic capsule along the planned tract."
+                    ],
+                    [
+                      {
+                        "strong": "3. Puncture a peripheral duct:"
+                      },
+                      " map adjacent portal/hepatic vessels with Doppler. Advance the 21-22G needle under ultrasound into a peripheral duct, aiming centrally along its course. Aspirate bile; save a culture specimen. Confirm with a small, gentle contrast injection; avoid pressurizing an infected obstructed system."
+                    ],
+                    [
+                      {
+                        "strong": "4. Upsize access:"
+                      },
+                      " advance the 0.018-inch wire centrally under fluoroscopy. Pass the matched transitional introducer over it, then remove the inner dilator/microwire while retaining the outer sheath. Establish compatible 0.035-inch wire access before exchanging to the angled catheter."
+                    ],
+                    [
+                      {
+                        "strong": "5. Define and cross:"
+                      },
+                      " use limited cholangiography to locate the obstruction. Work the angled Glidewire and 4-5 Fr Kumpe across it into the distal CBD and duodenum, or the jejunal limb after biliary-enteric surgery. Advance the catheter over the wire; confirm bowel location with a gentle injection before exchanging to an Amplatz soft tip."
+                    ],
+                    [
+                      {
+                        "strong": "6. If crossing fails:"
+                      },
+                      " leave an external drain with every side hole inside the upstream ducts. Decompress and return for staged internalization; do not force the wire or leave an opacified infected system undrained."
+                    ],
+                    [
+                      {
+                        "strong": "7. Dilate and place:"
+                      },
+                      " with stable wire purchase in bowel, make a small #11 skin nick and sequentially dilate to the selected drain size. Flush and straighten the dedicated biliary catheter with its matched cannula. Advance over the wire under fluoroscopy; hold the cannula stationary and advance the catheter off it once safely intraluminal."
+                    ],
+                    [
+                      {
+                        "strong": "8. Position the bypass:"
+                      },
+                      " place the distal loop in bowel. Proximal side holes drain bile above the obstruction; the catheter lumen carries it across to distal holes in bowel. Keep all proximal holes inside bile ducts, never in the transhepatic tract or peritoneum. Identify the most proximal side-hole marker on the selected catheter; a routine MPD is not interchangeable with a dedicated biliary drain."
+                    ]
+                  ]
+                },
+                {
+                  "type": "image",
+                  "src": "images/internal-external-sideholes.png",
+                  "alt": "Internal-external biliary catheter crossing a stricture, with proximal side holes in the bile duct and distal holes and pigtail in bowel.",
+                  "caption": "Side holes above the obstruction feed the catheter lumen; distal holes drain into bowel. Keep the proximal holes within ducts."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "9. Confirm and lock:"
+                      },
+                      " remove wire and cannula when positioned; form and lock the loop. Gently inject contrast to confirm upstream duct drainage, passage into bowel, and no extravasation. Save a final image showing the proximal side-hole marker and distal loop."
+                    ],
+                    [
+                      {
+                        "strong": "10. Secure and drain:"
+                      },
+                      " anchor with 2-0 Prolene, keeping the skin tie loose; use the service Roman-sandal 4/4/4/7 sequence without constricting the catheter. Connect to gravity drainage initially, dress the site, and document catheter size, side-hole position, and drained sectors. Do not immediately cap a fresh infected/obstructed system."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "CIRSE standards: transhepatic biliary drainage",
+                          "href": "https://pubmed.ncbi.nlm.nih.gov/34327586/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Evidence-based biliary procedure guidelines",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448229/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook biliary drainage catheter instructions",
+                          "href": "https://ifu.cookmedical.com/data/IFU_PDF/T_BDS_REV4.PDF"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

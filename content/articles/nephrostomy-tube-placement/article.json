@@ -212,12 +212,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -233,12 +227,6 @@
                     "strong": "Confirm antibiotics:"
                   },
                   " review the current agent, last dose, culture coverage, and whether additional pre-procedure coverage is needed."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -361,54 +349,184 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Nephrostomy tube placement"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Nephrostomy tube placement"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the plan:"
+                      },
+                      " side, obstruction level, urgency, antibiotics, and the intended drainage endpoint."
+                    ],
+                    [
+                      {
+                        "strong": "2. Map the kidney:"
+                      },
+                      " use ultrasound and Doppler to find a safe posterior calyx and avoid vessels or adjacent organs."
+                    ],
+                    [
+                      {
+                        "strong": "3. Access the calyx:"
+                      },
+                      " puncture the central papilla under image guidance; confirm urine return before gentle contrast."
+                    ],
+                    [
+                      {
+                        "strong": "4. Sample infected urine:"
+                      },
+                      " send cultures promptly and avoid pressurizing an infected system."
+                    ],
+                    [
+                      {
+                        "strong": "5. Secure wire access:"
+                      },
+                      " advance into the pelvis or ureter and stabilize the wire before dilation."
+                    ],
+                    [
+                      {
+                        "strong": "6. Place the catheter:"
+                      },
+                      " dilate the tract and form the locking loop fully within the collecting system."
+                    ],
+                    [
+                      {
+                        "strong": "7. Confirm drainage:"
+                      },
+                      " use gentle contrast, connect to gravity, secure the tube, and document the output."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the plan:"
-                  },
-                  " side, obstruction level, urgency, antibiotics, and the intended drainage endpoint."
-                ],
-                [
-                  {
-                    "strong": "2. Map the kidney:"
-                  },
-                  " use ultrasound and Doppler to find a safe posterior calyx and avoid vessels or adjacent organs."
-                ],
-                [
-                  {
-                    "strong": "3. Access the calyx:"
-                  },
-                  " puncture the central papilla under image guidance; confirm urine return before gentle contrast."
-                ],
-                [
-                  {
-                    "strong": "4. Sample infected urine:"
-                  },
-                  " send cultures promptly and avoid pressurizing an infected system."
-                ],
-                [
-                  {
-                    "strong": "5. Secure wire access:"
-                  },
-                  " advance into the pelvis or ureter and stabilize the wire before dilation."
-                ],
-                [
-                  {
-                    "strong": "6. Place the catheter:"
-                  },
-                  " dilate the tract and form the locking loop fully within the collecting system."
-                ],
-                [
-                  {
-                    "strong": "7. Confirm drainage:"
-                  },
-                  " use gentle contrast, connect to gravity, secure the tube, and document the output."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: ultrasound/Doppler with sterile cover/gel; fluoroscopy; CT for an uncertain window.",
+                    "Access: 21G needle, 0.018-inch microwire, matched transitional introducer (Neff/AccuStick).",
+                    "Working wire: compatible 0.035-inch soft-tip Amplatz; angled Glidewire and 4-5 Fr Kumpe if needed.",
+                    "Drain: commonly 8.5 or 10.2 Fr locking pigtail; small-loop option for a small pelvis. Larger 12-14 Fr may be needed for thick pus/debris.",
+                    "Placement: matched dilators and stiffening cannula; #11 blade.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin needle and longer 22G tract needle.",
+                    "Other: contrast, saline, syringes, sterile urine-culture container; 2-0 Prolene, needle driver, gravity bag, dressing.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Percutaneous nephrostomy"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map before prep:"
+                      },
+                      " review obstruction level, hydronephrosis, retrorenal colon, pleura, adjacent organs, and existing renal collections. Position prone or supported oblique; scan with Doppler. Choose a posterior lower- or mid-pole calyx with a subcostal path when feasible; avoid major vessels, colon, pleura, and a long tract through erector spinae."
+                    ],
+                    [
+                      {
+                        "strong": "2. Set the drainage goal:"
+                      },
+                      " confirm side and antibiotics already given, including culture-directed coverage when available. In infected obstruction/pyonephrosis, prioritize prompt collecting-system decompression with minimal manipulation. A separate renal/perinephric abscess may need its own drain; nephrostomy does not necessarily drain it."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Raise a lidocaine 1% (10 mg/mL) skin wheal and infiltrate the tract to the renal capsule under imaging guidance."
+                    ],
+                    [
+                      {
+                        "strong": "4. Enter a posterior calyx:"
+                      },
+                      " advance the 21G needle toward the papillary center of the selected calyx, with a posterolateral parenchymal route through the relatively less vascular Brodel plane. Avoid infundibular and direct hilar/pelvic puncture. Keep the tip visible and confirm urine return; send aspirated urine for culture."
+                    ],
+                    [
+                      {
+                        "strong": "5. Keep pressure low:"
+                      },
+                      " for pyonephrosis or suspected infected urine, let urine decompress first. Use ultrasound/wire confirmation and little or no contrast; if contrast is necessary, inject gently and no more than the volume aspirated. Do not distend the system or delay drainage for a full nephrostogram."
+                    ],
+                    [
+                      {
+                        "strong": "6. Secure wire access:"
+                      },
+                      " advance the 0.018-inch wire into the pelvis and, if easily accessible, ureter under fluoroscopy. Place the matched transitional introducer, retain its outer sheath, and exchange to a compatible 0.035-inch soft-tip working wire. Obtain stable intraluminal purchase without forcing the wire against urothelium or chasing the ureter during sepsis."
+                    ],
+                    [
+                      {
+                        "strong": "7. Dilate and place:"
+                      },
+                      " make a small #11 skin nick. Dilate over the wire to the selected catheter size, holding wire position. Flush/straighten the drain with its matched cannula; advance under fluoroscopy. Once the rigid tip is safely inside the collecting system, hold it stationary and advance the drain off it. Do not drive the stiffener into the pelvic wall."
+                    ],
+                    [
+                      {
+                        "strong": "8. Form the loop:"
+                      },
+                      " remove wire/cannula when secure, form and lock the pigtail in the renal pelvis, and keep all drainage holes within the collecting system. Select a tighter loop for a small pelvis rather than forcing a large pigtail to form. Confirm by imaging with only the minimum gentle contrast needed; allow immediate gravity drainage."
+                    ],
+                    [
+                      {
+                        "strong": "9. Secure and hand off:"
+                      },
+                      " anchor with 2-0 Prolene without constricting the tube; connect the gravity bag and dress. Save position imaging and document catheter size, urine appearance, cultures, and drainage. Monitor fever/rigors, BP, output, and hematuria; worsening sepsis or persistent bright-red bleeding needs prompt assessment. Follow the existing flush orders and confirm attending preference."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "CIRSE nephrostomy standards",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963180/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Emergency nephrostomy and pressure precautions",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3577588/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Pyonephrosis: access and decompression",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056339/"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]
@@ -516,11 +634,21 @@
           "title": "Access care",
           "items": [
             "Gravity drainage unless otherwise ordered.",
-            "Transient hematuria is expected; escalate persistent heavy bleeding, obstructing clots, hypotension, or falling Hgb.",
-            "Flush with 10 mL sterile saline twice daily while admitted; once daily after discharge.",
-            "Alternative per attending: flush with 10 mL sterile saline once daily until drainage is clear urine.",
-            "Confirm one flush plan with the attending; some do not routinely flush nephrostomy tubes."
+            "Transient hematuria is expected; escalate persistent heavy bleeding, obstructing clots, hypotension, or falling Hgb."
           ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Flush instructions - confirm attending preference:"
+          ],
+          "subitems": {
+            "0": [
+              "10 mL sterile saline twice daily while admitted; once daily after discharge.",
+              "Alternative: 10 mL sterile saline once daily until urine is clear.",
+              "Some attendings do not routinely flush."
+            ]
+          }
         },
         {
           "type": "checklist",

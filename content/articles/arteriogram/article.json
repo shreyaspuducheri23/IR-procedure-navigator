@@ -201,12 +201,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the hold/reversal plan, last doses, and active bleeding status."
@@ -228,12 +222,6 @@
                     "strong": "Confirm access plan:"
                   },
                   " femoral versus radial route, vessel patency, and baseline distal perfusion."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -456,6 +444,25 @@
               "blocks": [
                 {
                   "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: ultrasound with Doppler, sterile probe cover/gel; fluoroscopy and DSA; radiopaque marker.",
+                    "Access: micropuncture set - 21G needle, 0.018-inch microwire, 4 Fr transitional introducer; 5 Fr arterial sheath.",
+                    "Working wires: 0.035-inch Bentson; 0.035-inch angled Glidewire.",
+                    "Diagnostic catheters: 5 Fr Cobra C2, Simmons 1/2, or SOS Omni.",
+                    "Microcatheter: Progreat 2.4 Fr, 110/130 cm; microwire: Fathom-16, 0.016 inch, commonly 180 cm.",
+                    "Injection: contrast, saline, syringes, stopcock, hemostatic valve, power injector/tubing.",
+                    "Embolics: coils, gelatin sponge, particles, or liquid agent; matched delivery system.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); syringe; 27-30G skin-infiltration needle.",
+                    "Sterile supplies: skin prep, gloves, gown, drapes, gauze, dressing.",
+                    "Hemostasis: manual compression or access-compatible closure device."
+                  ]
+                },
+                {
+                  "type": "heading",
                   "text": "Femoral access and mesenteric bleeding"
                 },
                 {
@@ -471,7 +478,7 @@
                       {
                         "strong": "2. Obtain CFA access:"
                       },
-                      " prep, drape, and infiltrate lidocaine. Under ultrasound, enter the anterior wall with a 21G needle. Advance the 0.018-inch microwire into the iliac artery under fluoroscopy; stop for resistance or a subintimal course."
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Infiltrate lidocaine 1% (10 mg/mL). Under ultrasound, enter the anterior wall with a 21G needle. Advance the 0.018-inch microwire into the iliac artery under fluoroscopy; stop for resistance or a subintimal course."
                     ],
                     [
                       {

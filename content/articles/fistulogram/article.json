@@ -184,60 +184,10 @@
             {
               "type": "list",
               "items": [
-                [
-                  {
-                    "strong": "Confirm indication."
-                  },
-                  ""
-                ],
-                [
-                  {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
-                    "strong": "Review imaging:"
-                  },
-                  " available prior studies for access anatomy, stenosis/thrombus, and central outflow."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
-                ],
-                [
-                  {
-                    "strong": "Confirm consent:"
-                  },
-                  " discuss the procedure and patient-specific risks; identify a surrogate if needed."
-                ]
-              ]
-            },
-            {
-              "type": "heading",
-              "text": "Physical exam"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Evaluate fistula exam and access patency before the procedure."
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Evaluate fistula for thrill/pulse.",
-                "POC ultrasound to evaluate patency.",
-                "Formal vascular ultrasound to evaluate flows."
+                "Access: AVF/AVG, side, inflow artery/outflow vein, creation date; prior intervention count, dates, and targets. Review prior imaging.",
+                "Current dysfunction: poor flow, high venous pressures, prolonged bleeding, cannulation difficulty, or arm swelling; check thrill/pulse and ultrasound patency.",
+                "Last dialysis: date, completed versus failed, and reason stopped; confirm next session/access needs.",
+                "Readiness: volume overload/dyspnea, BP, potassium and other significant lab abnormalities; urgent instability may require dialysis/stabilization before intervention."
               ]
             }
           ]
@@ -366,54 +316,256 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Define the problem."
+                      },
+                      " Match dialysis symptoms with exam, ultrasound, and prior interventions."
+                    ],
+                    [
+                      {
+                        "strong": "2. Access with a plan."
+                      },
+                      " Use ultrasound; choose a site and direction that reach the suspected lesion."
+                    ],
+                    [
+                      {
+                        "strong": "3. Image the whole circuit."
+                      },
+                      " Include arterial inflow, anastomosis, access, and central outflow."
+                    ],
+                    [
+                      {
+                        "strong": "4. Find the cause."
+                      },
+                      " Stenosis, clot, poor maturation, or hand ischemia? Treat what explains the dysfunction."
+                    ],
+                    [
+                      {
+                        "strong": "5. Treat selectively."
+                      },
+                      " Angioplasty for culprit stenosis; declot plus lesion treatment for thrombosis. Escalate to stent-graft or surgery when appropriate."
+                    ],
+                    [
+                      {
+                        "strong": "6. Confirm the result."
+                      },
+                      " Check completion imaging, thrill, and hand perfusion; exclude residual obstruction, leak, or clot."
+                    ],
+                    [
+                      {
+                        "strong": "7. Close and hand off."
+                      },
+                      " Preserve flow during hemostasis. Tell dialysis staff about usability, puncture restrictions, and suture removal."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Define the problem."
-                  },
-                  " Match dialysis symptoms with exam, ultrasound, and prior interventions."
-                ],
-                [
-                  {
-                    "strong": "2. Access with a plan."
-                  },
-                  " Use ultrasound; choose a site and direction that reach the suspected lesion."
-                ],
-                [
-                  {
-                    "strong": "3. Image the whole circuit."
-                  },
-                  " Include arterial inflow, anastomosis, access, and central outflow."
-                ],
-                [
-                  {
-                    "strong": "4. Find the cause."
-                  },
-                  " Stenosis, clot, poor maturation, or hand ischemia? Treat what explains the dysfunction."
-                ],
-                [
-                  {
-                    "strong": "5. Treat selectively."
-                  },
-                  " Angioplasty for culprit stenosis; declot plus lesion treatment for thrombosis. Escalate to stent-graft or surgery when appropriate."
-                ],
-                [
-                  {
-                    "strong": "6. Confirm the result."
-                  },
-                  " Check completion imaging, thrill, and hand perfusion; exclude residual obstruction, leak, or clot."
-                ],
-                [
-                  {
-                    "strong": "7. Close and hand off."
-                  },
-                  " Preserve flow during hemostasis. Tell dialysis staff about usability, puncture restrictions, and suture removal."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, towels, gauze, dressing.",
+                    "Imaging: ultrasound with sterile cover/gel; fluoroscopy and DSA.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 5-10 mL syringes; 25G needle (source setup; 27-30G skin needle also used).",
+                    "Access: 21G micropuncture needle, 0.018-inch microwire, 4-5 Fr transitional introducer; #11 blade.",
+                    "Working access: short 5-6 Fr sheath; larger sheath for devices requiring it.",
+                    "Directional catheter: 4-5 Fr Kumpe-shaped catheter.",
+                    "Wires: 0.035-inch angled Glidewire, 150-180 cm; 0.035-inch Bentson, Rosen, or Amplatz stiff.",
+                    "Angioplasty: balloon sized to reference vessel and lesion length; inflation device (Indeflator).",
+                    "Injection/flush: iodinated contrast, saline, syringes, tubing, stopcocks.",
+                    "Hemostasis: manual compression or purse-string/retention suture; needle driver and dressing."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Wire selection",
+                  "header": [
+                    "Wire",
+                    "Role"
+                  ],
+                  "rows": [
+                    [
+                      "Glidewire",
+                      "Hydrophilic; cross stenosis and tortuosity."
+                    ],
+                    [
+                      "Bentson",
+                      "Flexible; routine exchanges."
+                    ],
+                    [
+                      "Rosen",
+                      "Curved tip; added balloon-delivery support."
+                    ],
+                    [
+                      "Amplatz stiff",
+                      "Greater shaft support for difficult device delivery."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Fistulogram with possible balloon angioplasty"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map the access:"
+                      },
+                      " confirm AVF versus AVG and review surgical anatomy/prior interventions. Identify the dysfunction: poor flow, high venous pressures, prolonged bleeding, cannulation difficulty, altered thrill, or arm swelling. Palpate and scan the anastomosis, circuit, outflow, thrombus, and puncture site. Marked pulsatility suggests outflow obstruction; absent thrill raises concern for thrombosis."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain access:"
+                      },
+                      " position the arm for ultrasound and fluoroscopy. Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Infiltrate lidocaine 1% (10 mg/mL). Choose puncture direction for the lesion, commonly antegrade toward central veins; leave room between entry and lesion for the sheath and balloon. Enter with the 21G needle under ultrasound, pass the 0.018-inch wire under fluoroscopy, remove the needle, and make a tiny #11 nick if needed. Insert the 4-5 Fr introducer; remove inner dilator/wire, aspirate, and flush."
+                    ],
+                    [
+                      {
+                        "strong": "3. Image the entire circuit:"
+                      },
+                      " inject through the introducer and obtain sequential DSA: arterial inflow/anastomosis, juxta-anastomotic segment, peripheral outflow, cephalic arch when present, axillary/subclavian veins, brachiocephalic vein, and SVC. Look for stenosis, thrombus, occlusion, collaterals, aneurysm, and pseudoaneurysm. Use brief outflow compression with reflux angiography to show inflow; avoid forceful injection into an occluded circuit."
+                    ]
+                  ]
+                },
+                {
+                  "type": "image",
+                  "src": "images/antegrade-access-circuit.png",
+                  "alt": "Simplified AV fistula showing feeding artery, arterial anastomosis, antegrade access, outflow stenosis, peripheral outflow, and central veins.",
+                  "caption": "AV fistula circuit and antegrade access toward venous outflow."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "4. Establish working access:"
+                      },
+                      " treat a culprit stenosis of at least 50% associated with clinical dysfunction, not incidental narrowing alone. Pass the 0.035-inch wire through the compatible outer introducer and exchange for a short 5-6 Fr sheath. Retain wire control; remove the sheath dilator, aspirate, and flush."
+                    ],
+                    [
+                      {
+                        "strong": "5. Cross the lesion:"
+                      },
+                      " use an angled 0.035-inch Glidewire and 4-5 Fr Kumpe-shaped catheter. Advance the catheter beyond the stenosis and confirm intraluminal position before device delivery. Exchange to Bentson, Rosen, or Amplatz only if needed for support; retain a compatible wire that already works. Stop for unexplained resistance."
+                    ],
+                    [
+                      {
+                        "strong": "6. Perform angioplasty:"
+                      },
+                      " measure the adjacent normal vessel and lesion length; use the sizing examples below as a reference, not a fixed prescription. Prepare/de-air the balloon and inflation device with the specified contrast/saline mixture. Cover the lesion with the balloon markers, inflate under fluoroscopy, and watch the waist efface. A 1-2 minute inflation is common, adjusted for lesion response and tolerance; do not exceed rated burst pressure. Fully deflate, then retract the balloon over the retained wire, clear of the treated segment. Repeat venography through the sheath to assess residual stenosis and check for dissection or contrast extravasation; keep wire access until the result is satisfactory."
+                    ]
+                  ]
+                },
+                {
+                  "type": "image",
+                  "src": "images/angioplasty-balloon-dimensions.png",
+                  "alt": "Angioplasty balloon diagram showing a 6 mm diameter, 40 mm length, and radiopaque end markers.",
+                  "caption": "6 mm x 40 mm balloon: diameter x length; markers bracket the treatment segment."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "7. Assess the result:"
+                      },
+                      " confirm improved caliber/flow, ideally <30% residual stenosis, and assess collaterals, recoil, dissection, and extravasation. Persistent waist during inflation suggests resistant stenosis; recurrent narrowing after deflation suggests recoil. Consider repeat/prolonged inflation, high-pressure or specialty balloon, or selected stent-graft treatment. Preserve future access options; bare-metal stents are not routine first-line treatment."
+                    ],
+                    [
+                      {
+                        "strong": "8. Complete and secure:"
+                      },
+                      " perform completion fistulography, confirm no extravasation, and reassess the thrill. Remove wire/sheath and use manual compression or a purse-string/retention suture without obstructing access flow. Dress the site. If a retention suture is placed, remove it on post-procedure day 1. Document readiness for dialysis and cannulation restrictions."
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Illustrative balloon diameters - measure the reference vessel",
+                  "header": [
+                    "Location",
+                    "Diameter"
+                  ],
+                  "rows": [
+                    [
+                      "Arterial anastomosis",
+                      "3-5 mm"
+                    ],
+                    [
+                      "Juxta-anastomotic segment",
+                      "4-6 mm"
+                    ],
+                    [
+                      "Peripheral venous outflow",
+                      "5-8 mm"
+                    ],
+                    [
+                      "Larger mature fistula outflow",
+                      "7-10 mm"
+                    ],
+                    [
+                      "Central veins",
+                      "Often 10 mm or greater"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Balloon notation: 6 mm x 40 mm = diameter x length. Sheath size and wire length must match the selected balloon/stent-graft."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "KDOQI 2019 Vascular Access Guideline",
+                          "href": "https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "KDOQI: angioplasty technical success and clinically significant stenosis",
+                          "href": "https://kidneyfoundation.cachefly.net/professionals/KDOQI/guideline_upHD_PD_VA/va_guide6.htm"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

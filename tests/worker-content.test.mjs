@@ -52,7 +52,7 @@ test('GET returns the article, its blob sha, and its images', async () => {
   assert.equal(data.ok, true);
   assert.equal(data.article.id, 'paracentesis');
   assert.equal(data.sha, blobSha(github.read(filePath('paracentesis'))));
-  assert.deepEqual(data.images, ['paracentesis-anatomy.png', 'paracentesis-cross-section.png']);
+  assert.deepEqual(data.images, ['paracentesis-anatomy.png', 'paracentesis-cross-section.png', 'parietal-peritoneum-anesthesia.png']);
   assert.equal((await call('GET', '/content/articles/no-such-article')).status, 404);
 });
 

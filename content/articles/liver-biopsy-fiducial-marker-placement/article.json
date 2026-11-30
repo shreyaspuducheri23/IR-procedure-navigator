@@ -219,12 +219,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -234,6 +228,12 @@
                     "strong": "Review imaging:"
                   },
                   " target location, nearby vessels/bile ducts, and a safe path avoiding pleura or bowel."
+                ],
+                [
+                  {
+                    "strong": "Check pathology request:"
+                  },
+                  " confirm requested studies and specimen handling."
                 ],
                 [
                   {
@@ -252,12 +252,6 @@
                     "strong": "Specimen requests confirmed"
                   },
                   " (histology, cytopathology, microbiology/cultures as indicated)."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {

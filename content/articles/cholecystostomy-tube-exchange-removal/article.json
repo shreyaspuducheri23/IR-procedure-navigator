@@ -227,18 +227,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " no routine holds for uncomplicated mature-tract exchange/removal."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " prior access route, drain position, and cystic duct/CBD patency on prior tube studies; verify tract age from the procedure record."
@@ -248,12 +236,6 @@
                     "strong": "Confirm removal readiness:"
                   },
                   " clinical recovery, tract maturity, duct patency, and capping tolerance when applicable."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -354,36 +336,161 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Assess the tube:"
+                      },
+                      " inspect the site and gently inject contrast to confirm position, duct patency, and any leak."
+                    ],
+                    [
+                      {
+                        "strong": "2. Exchange if needed:"
+                      },
+                      " maintain wire access, unlock/remove the old tube, and place the replacement with all side holes intraluminal."
+                    ],
+                    [
+                      {
+                        "strong": "3. Remove only when ready:"
+                      },
+                      " confirm removal criteria, release the locking mechanism, and gently withdraw the tube."
+                    ],
+                    [
+                      {
+                        "strong": "4. Complete care:"
+                      },
+                      " confirm drainage and secure an exchanged tube; dress the site after removal and provide return precautions."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Assess the tube:"
-                  },
-                  " inspect the site and gently inject contrast to confirm position, duct patency, and any leak."
-                ],
-                [
-                  {
-                    "strong": "2. Exchange if needed:"
-                  },
-                  " maintain wire access, unlock/remove the old tube, and place the replacement with all side holes intraluminal."
-                ],
-                [
-                  {
-                    "strong": "3. Remove only when ready:"
-                  },
-                  " confirm removal criteria, release the locking mechanism, and gently withdraw the tube."
-                ],
-                [
-                  {
-                    "strong": "4. Complete care:"
-                  },
-                  " confirm drainage and secure an exchanged tube; dress the site after removal and provide return precautions."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "callout",
+                  "variant": "caution",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "items": [
+                        "Contrast: small-volume, gentle injections only. Avoid overdistending the gallbladder/biliary tree; raised pressure can provoke bacteremia, cholangitis, or sepsis."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: fluoroscopy; iodinated contrast, saline, 5-10 mL syringes, tubing/stopcock.",
+                    "Wire: short 0.035-inch Amplatz, soft tip; compatible with the existing drain.",
+                    "Replacement drain: locking pigtail, matched to existing size; commonly 8.5 or 10.2 Fr.",
+                    "Exchange support: matched flexible plastic stiffening cannula; no sharp trocar for exchange.",
+                    "Securement: 2-0 Prolene, needle driver/hemostat, scissors.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze, dressing, gravity bag.",
+                    "Local anesthetic if needed: lidocaine 1% (10 mg/mL), syringe, 27-30G skin needle."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Cholecystostomy tube exchange"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Scout and assess:"
+                      },
+                      " save a scout fluoroscopic image, then gently inject contrast through the tube before unlocking or cutting it. Assess catheter position, cystic duct/CBD patency, contrast passage into the duodenum, and leakage."
+                    ],
+                    [
+                      {
+                        "strong": "Removal versus exchange:"
+                      },
+                      " Consider removal when clinically recovered, contrast drains through the cystic duct/CBD into the duodenum without leak, and the tract is expected to be mature (commonly around 6 weeks; longer if healing is impaired). Confirm the surgical plan and tolerance of capping if performed. Six weeks and a patent duct do not alone prove tract maturity; assess the tract if uncertain. For approved removal, release the lock and gently withdraw the tube; no wire is left. Otherwise continue the exchange steps below for obstruction, malfunction, or scheduled maintenance."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and release:"
+                      },
+                      " apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves and gown. Remove the skin suture. Release the pigtail lock; cut the external catheter below the hub only if required by its locking mechanism. Do not cut the wire or retained intraluminal catheter."
+                    ],
+                    [
+                      {
+                        "strong": "3. Secure wire access:"
+                      },
+                      " advance the soft tip of the short Amplatz through the drain into the gallbladder under fluoroscopy. Maintain a stable loop without forcing the wire against the wall. A blocked lumen must be crossed safely before removing the tube; do not blindly probe an immature tract."
+                    ],
+                    [
+                      {
+                        "strong": "4. Remove the old drain:"
+                      },
+                      " ensure the pigtail is unlocked and unfurls. Withdraw over the wire with short, controlled pinch-pull movements while maintaining wire position. Stop for resistance or wire displacement; do not pull a locked loop through the tract."
+                    ],
+                    [
+                      {
+                        "strong": "5. Prepare the replacement:"
+                      },
+                      " flush the drain and insert its flexible plastic stiffening cannula to straighten/support it. This exchange technique uses the plastic cannula rather than the rigid metal stiffener; do not use a sharp trocar. Load onto the retained wire."
+                    ],
+                    [
+                      {
+                        "strong": "6. Advance and tee off:"
+                      },
+                      " advance under fluoroscopy until the catheter/cannula tip is safely within the gallbladder. Hold the plastic cannula stationary and straight; advance only the drain off it to seat the pigtail segment. Do not advance the cannula against the gallbladder wall."
+                    ],
+                    [
+                      {
+                        "strong": "7. Confirm and lock:"
+                      },
+                      " remove cannula and wire when the catheter is securely intraluminal. Gently inject contrast to confirm gallbladder filling and all side holes inside the lumen. Pull the retention string to form the pigtail, engage the lock, and save a final contrast image; exclude extravasation."
+                    ],
+                    [
+                      {
+                        "strong": "8. Suture and drain:"
+                      },
+                      " place a 2-0 Prolene skin anchor, leaving it loose against the skin. Secure the tube with the service Roman-sandal 4/4/4/7 sequence: alternating crosses beneath the tube, tying 4, 4, 4, then 7 throws. Do not constrict the tube or skin. Attach gravity drainage and dress the site. This tube-fixation suture remains until exchange/removal; it is not a next-day vascular retention suture."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Device reference"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Cook multipurpose drainage catheter instructions",
+                          "href": "https://ifu.cookmedical.com/data/IFU_PDF/T_MULTI_REV4.PDF"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

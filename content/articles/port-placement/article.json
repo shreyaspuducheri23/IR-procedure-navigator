@@ -200,48 +200,9 @@
             {
               "type": "list",
               "items": [
-                [
-                  {
-                    "strong": "Confirm indication."
-                  },
-                  ""
-                ],
-                [
-                  {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab. on active chemotherapy: obtain and review CBC with differential before starting, including platelets, WBC, and ANC. If on warfarin, confirm INR within 30 days."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
-                    "strong": "Review imaging:"
-                  },
-                  " access vein patency, central venous obstruction, and existing devices."
-                ],
-                [
-                  {
-                    "strong": "Port side:"
-                  },
-                  " avoid the side of the primary cancer when feasible; confirm planned surgery/radiation and exceptions with oncology and the attending."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
-                ],
-                [
-                  {
-                    "strong": "Confirm consent:"
-                  },
-                  " discuss the procedure and patient-specific risks; identify a surrogate if needed."
-                ]
+                "Breast cancer: confirm side; plan the port on the opposite side.",
+                "Active chemotherapy: CBC resulted before starting; review platelets and WBC/differential.",
+                "Access vein: confirm patency; check for central venous obstruction and existing devices."
               ]
             }
           ]
@@ -354,48 +315,190 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Plan the vein and pocket"
+                      },
+                      " considering patency, skin condition, prior devices, and treatment needs."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep, anesthetize, and access"
+                      },
+                      " the vein under ultrasound with full sterile precautions; confirm venous wire position."
+                    ],
+                    [
+                      {
+                        "strong": "3. Create the pocket and tunnel"
+                      },
+                      " with a smooth catheter course and enough tissue to cover the reservoir."
+                    ],
+                    [
+                      {
+                        "strong": "4. Position and connect the catheter"
+                      },
+                      " using fluoroscopy to set tip depth; trim and assemble per device instructions."
+                    ],
+                    [
+                      {
+                        "strong": "5. Confirm function"
+                      },
+                      " by aspirating blood and flushing through a noncoring needle; check for kinks, leaks, and tip position."
+                    ],
+                    [
+                      {
+                        "strong": "6. Secure, close, and document"
+                      },
+                      " hemostasis, final imaging, device details, and readiness for use; lock per local protocol."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Plan the vein and pocket"
-                  },
-                  " considering patency, skin condition, prior devices, and treatment needs."
-                ],
-                [
-                  {
-                    "strong": "2. Prep, anesthetize, and access"
-                  },
-                  " the vein under ultrasound with full sterile precautions; confirm venous wire position."
-                ],
-                [
-                  {
-                    "strong": "3. Create the pocket and tunnel"
-                  },
-                  " with a smooth catheter course and enough tissue to cover the reservoir."
-                ],
-                [
-                  {
-                    "strong": "4. Position and connect the catheter"
-                  },
-                  " using fluoroscopy to set tip depth; trim and assemble per device instructions."
-                ],
-                [
-                  {
-                    "strong": "5. Confirm function"
-                  },
-                  " by aspirating blood and flushing through a noncoring needle; check for kinks, leaks, and tip position."
-                ],
-                [
-                  {
-                    "strong": "6. Secure, close, and document"
-                  },
-                  " hemostasis, final imaging, device details, and readiness for use; lock per local protocol."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Port: Vaccess 8 Fr kit; catheter, connector, tunneler, and matched peel-away sheath/dilator.",
+                    "Access: 21G micropuncture needle, 0.018-inch microwire, transitional introducer.",
+                    "Working wire: 0.035-inch Amplatz, 180 cm, soft tip.",
+                    "Imaging: ultrasound with Doppler and sterile cover/gel; fluoroscopy; sterile ruler.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin needle, longer needle for pocket/tunnel; syringes.",
+                    "Dissection: scalpel, forceps, hemostat/Kelly clamp, scissors, atraumatic clamp.",
+                    "Port access: non-coring Huber needle; 10 mL syringe; sterile saline.",
+                    "Heparin lock - service regimen: 3 mL of 100 units/mL (300 units total); not for heparin allergy/HIT.",
+                    "Closure: needle driver; 2-0 Vicryl for deep pocket; 4-0 absorbable subcuticular suture, skin glue, or Steri-Strips.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, cap, mask, gloves, gown, full-body drape, gauze, dressing."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Right IJ chest port placement"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map access and pocket:"
+                      },
+                      " scan the low right neck above the clavicle. Confirm IJ patency and compressibility; identify the carotid, usually medial/posteromedial. Choose a caudally directed tract that avoids the artery and pleura. Mark the pocket roughly two fingerbreadths below the clavicle in the mid chest, away from the primary cancer, wounds, and bra/seatbelt pressure."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Use maximal barriers: cap, mask, sterile gown, and full-body drape. Raise a skin wheal with lidocaine 1% (10 mg/mL); infiltrate to the vein under ultrasound. Track the cumulative dose across neck, pocket, and tunnel."
+                    ],
+                    [
+                      {
+                        "strong": "3. Access the IJ:"
+                      },
+                      " make a small skin nick along the planned tract and gently spread subcutaneous tissue with forceps. Enter through the nick with the 21G needle under real-time ultrasound; confirm the tip in the vein and blood return. Advance the 0.018-inch wire centrally under fluoroscopy; stop for resistance or ectopy."
+                    ],
+                    [
+                      {
+                        "strong": "4. Measure the venous segment:"
+                      },
+                      " place the transitional introducer over the microwire. Under fluoroscopy, place the wire tip at the intended cavoatrial junction and mark its position at the introducer. Measure the intravascular length with a sterile ruler, accounting for the actual external introducer/hub length rather than automatically subtracting 4 cm. Add the tunnel and port-connector lengths before trimming."
+                    ],
+                    [
+                      {
+                        "strong": "5. Establish working-wire access:"
+                      },
+                      " remove the microwire and inner transitional dilator while retaining the outer introducer. Insert the compatible 0.035-inch Amplatz soft tip under fluoroscopy through the SVC/RA into the IVC. Retain control of the wire throughout exchanges; do not advance the stiff segment into the heart."
+                    ],
+                    [
+                      {
+                        "strong": "6. Anesthetize and create the pocket:"
+                      },
+                      " infiltrate lidocaine 1% (10 mg/mL) along the planned incision, inferior pocket margins, and tunnel to the neck. Incise to the port reservoir width, then bluntly spread inferiorly with a hemostat to create a superficial subcutaneous pocket above pectoral fascia. Seat the reservoir below, not directly beneath, the incision; avoid an oversized pocket or skin blanching."
+                    ],
+                    [
+                      {
+                        "strong": "7. Prepare and tunnel:"
+                      },
+                      " flush the port/catheter with saline and check the connection for leaks. Seat the port and tunnel the catheter from the pocket toward the venotomy. Once the tunneler exits the neck, direct it away from the head for pull-through; do not bend a rigid tunneler. Keep the catheter free of twists and sharp bends."
+                    ],
+                    [
+                      {
+                        "strong": "8. Place the peel-away:"
+                      },
+                      " exchange the introducer over the Amplatz for the Vaccess kit peel-away sheath/dilator under fluoroscopy. Maintain wire control without bowing or excessive tension. Confirm a central venous course before removing the dilator and wire."
+                    ],
+                    [
+                      {
+                        "strong": "9. Trim and insert:"
+                      },
+                      " with the port seated, recheck the planned catheter course and measured length under fluoroscopy. Cut squarely with scissors. Keep the sheath hub occluded during exchange; promptly insert the saline-filled catheter, then split and peel the sheath while advancing the catheter. Coordinate breath hold to limit air entry; do not leave an open hub."
+                    ],
+                    [
+                      {
+                        "strong": "10. Confirm position:"
+                      },
+                      " save fluoroscopy showing the entire port, connection, tunnel, and catheter tip. Target the cavoatrial junction; approximately two vertebral body heights below the carina is a reference, not a fixed target in every patient. Exclude kinking, pinch-off, and an excessively deep tip."
+                    ],
+                    [
+                      {
+                        "strong": "11. Test and lock:"
+                      },
+                      " access the septum through the skin with a non-coring Huber needle, perpendicular to the reservoir. Aspirate blood and flush with saline using a 10 mL syringe; check for swelling, leakage, or resistance. Apply the service heparin lock: 3 mL of 100 units/mL (300 units total), unless contraindicated."
+                    ],
+                    [
+                      {
+                        "strong": "12. Close and dress:"
+                      },
+                      " confirm hemostasis. Close the deep pocket with buried 2-0 Vicryl; close skin with running 4-0 absorbable subcuticular suture, skin glue, or Steri-Strips according to attending preference. Approximate the neck nick and apply dressings. Document tip position, patency, lock, and whether the port is ready for use."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Vaccess 8 Fr device record",
+                          "href": "https://accessgudid.nlm.nih.gov/devices/00801741027451"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Safe vascular access 2025: central catheter tip positioning",
+                          "href": "https://onlinelibrary.wiley.com/doi/10.1111/anae.16727"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

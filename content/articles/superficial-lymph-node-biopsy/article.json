@@ -178,21 +178,15 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " target node, nearby vessels, and a safe needle path."
+                ],
+                [
+                  {
+                    "strong": "Check pathology request:"
+                  },
+                  " confirm requested studies and specimen handling."
                 ],
                 [
                   {
@@ -205,12 +199,6 @@
                     "strong": "Confirm FNA vs core biopsy"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -379,7 +367,7 @@
                   "type": "list",
                   "items": [
                     "FNA needles: typically 25G.",
-                    "Local anesthetic: lidocaine.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin-infiltration needle.",
                     "Sterile supplies: drapes, towels, gloves, gown.",
                     "Specimen containers: cups.",
                     "Ultrasound: probe and sterile cover."
@@ -398,13 +386,13 @@
                       {
                         "strong": "2. Prep and drape:"
                       },
-                      " remove the gel, clean and prep the site, then place sterile blue drapes."
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel."
                     ],
                     [
                       {
                         "strong": "3. Anesthetize:"
                       },
-                      " infiltrate lidocaine along the planned needle tract to the target."
+                      " infiltrate lidocaine 1% (10 mg/mL) along the planned needle tract to the target."
                     ],
                     [
                       {

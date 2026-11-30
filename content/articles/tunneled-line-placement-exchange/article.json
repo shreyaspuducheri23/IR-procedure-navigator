@@ -222,18 +222,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " access vein patency, central stenosis/thrombosis, and existing catheter or hardware."
@@ -252,12 +240,6 @@
                 ],
                 [
                   {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
-                ],
-                [
-                  {
                     "strong": "Confirm consent:"
                   },
                   " discuss the procedure and patient-specific risks; identify a surrogate if needed."
@@ -271,12 +253,6 @@
             {
               "type": "list",
               "items": [
-                [
-                  {
-                    "strong": "Verify labs:"
-                  },
-                  " confirm results meet procedure-specific requirements when indicated; see the Labs tab."
-                ],
                 [
                   {
                     "strong": "Document the reason for exchange"
@@ -294,12 +270,6 @@
                     "strong": "Assess for fever"
                   },
                   ", bacteremia, blood cultures, exit-site erythema, drainage, or tunnel tenderness; avoid over-wire exchange with tunnel infection."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ]
               ]
             }
@@ -506,7 +476,7 @@
                     "Tunneler: catheter kit.",
                     "Imaging: ultrasound with sterile cover; fluoroscopy.",
                     "Sterile supplies: gloves, gown, drapes, skin prep, dressing.",
-                    "Local anesthetic: lidocaine.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin-infiltration needle.",
                     "Scalpel: #11 blade.",
                     "Syringes: 10 mL or larger.",
                     "Lumen supplies: saline, caps, prescribed lock solution.",
@@ -527,7 +497,7 @@
                       {
                         "strong": "2. Prep and anesthetize:"
                       },
-                      " use maximal sterile barriers; allow skin prep to dry. Infiltrate the neck, exit site, and entire planned tunnel, tracking the total lidocaine dose."
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Use maximal sterile barriers: cap, mask, sterile gown, and full-body drape. Infiltrate the neck, exit site, and entire planned tunnel, tracking the total lidocaine 1% (10 mg/mL) dose."
                     ],
                     [
                       {

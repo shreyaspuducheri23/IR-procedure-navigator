@@ -179,27 +179,9 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " IVC patency/caliber, renal vein level, and caval variants."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -320,48 +302,197 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm indication and device"
+                      },
+                      " including access-compatible delivery system and a retrieval plan when appropriate."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain venous access"
+                      },
+                      " under ultrasound and advance the catheter into the IVC."
+                    ],
+                    [
+                      {
+                        "strong": "3. Perform cavography"
+                      },
+                      " to define renal veins, iliac confluence, diameter, variants, and thrombus."
+                    ],
+                    [
+                      {
+                        "strong": "4. Position the delivery sheath"
+                      },
+                      " at the planned landing zone; confirm orientation and device-specific deployment landmarks."
+                    ],
+                    [
+                      {
+                        "strong": "5. Deploy under fluoroscopy"
+                      },
+                      " following the device instructions while maintaining stable, centered positioning."
+                    ],
+                    [
+                      {
+                        "strong": "6. Confirm and document"
+                      },
+                      " filter level, expansion, and tilt; remove the sheath, obtain hemostasis, and arrange retrieval follow-up."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm indication and device"
-                  },
-                  " including access-compatible delivery system and a retrieval plan when appropriate."
-                ],
-                [
-                  {
-                    "strong": "2. Obtain venous access"
-                  },
-                  " under ultrasound and advance the catheter into the IVC."
-                ],
-                [
-                  {
-                    "strong": "3. Perform cavography"
-                  },
-                  " to define renal veins, iliac confluence, diameter, variants, and thrombus."
-                ],
-                [
-                  {
-                    "strong": "4. Position the delivery sheath"
-                  },
-                  " at the planned landing zone; confirm orientation and device-specific deployment landmarks."
-                ],
-                [
-                  {
-                    "strong": "5. Deploy under fluoroscopy"
-                  },
-                  " following the device instructions while maintaining stable, centered positioning."
-                ],
-                [
-                  {
-                    "strong": "6. Confirm and document"
-                  },
-                  " filter level, expansion, and tilt; remove the sheath, obtain hemostasis, and arrange retrieval follow-up."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Access: ultrasound, sterile cover/gel; 21G micropuncture needle, 0.018-inch wire, 4-5 Fr introducer.",
+                    "Wire: 0.035-inch Bentson; supported exchange wire when required by the delivery system.",
+                    "Cavography: 5 Fr calibrated pigtail/flush catheter; contrast, injector/tubing, syringes, saline.",
+                    "Filter: select for measured IVC diameter, landing-zone length, access direction, and retrieval plan; use its matched sheath/dilator.",
+                    "Delivery profile: commonly 7-9 Fr systems; labeled sheath size may describe inner diameter, not puncture profile.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); syringe, 27-30G skin needle.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, #11 blade, gauze, dressing."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "IVC filter placement"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Review the route and indication:"
+                      },
+                      " confirm the filter indication and retrieval owner. Review CT for caval caliber, thrombus, renal veins, duplication, and access-vein patency. Do not choose a route that traverses known access-path thrombus."
+                    ],
+                    [
+                      {
+                        "strong": "2. Select access:"
+                      },
+                      " right IJ offers a relatively straight course and avoids lower-extremity thrombus; right common femoral vein is another standard option. Left femoral access has a sharper iliocaval angle and can increase sheath angulation/filter tilt; use right-sided access when suitable. Match the filter loading orientation and delivery set to jugular versus femoral entry."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and obtain access:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Infiltrate lidocaine 1% (10 mg/mL). Enter with the 21G needle under ultrasound, pass the 0.018-inch wire, and exchange through the transitional introducer to the 0.035-inch wire."
+                    ],
+                    [
+                      {
+                        "strong": "4. Perform calibrated cavography:"
+                      },
+                      " place the 5 Fr flush catheter near the iliac confluence and image through the renal-vein level. Define both renal inflows, iliac confluence, thrombus, stenosis, and variants. Measure maximal diameter at the actual landing zone using catheter calibration at the same level; measure usable infrarenal length. Use an additional projection or IVUS if flattening or magnification makes a single AP measurement unreliable."
+                    ],
+                    [
+                      {
+                        "strong": "5. Choose the device and level:"
+                      },
+                      " adult infrarenal IVC is often roughly 15-25 mm, but measure this patient. Many retrievable filters have a maximum labeled diameter of 28-30 mm; the selected device limit is mandatory. Plan the filter apex immediately below the lowest renal-vein inflow, with sufficient length above the iliac confluence. Vertebral level alone is not a renal-vein landmark."
+                    ],
+                    [
+                      {
+                        "strong": "6. Establish delivery support:"
+                      },
+                      " from femoral access, a soft wire tip may be positioned beyond the RA in the SVC under fluoroscopy to support sheath passage; from IJ access, support is obtained caudally in the IVC/iliac vein. Avoid the RV and cardiac looping; withdraw for ectopy. This wire is not an embolic barrier or a filter-migration safeguard. Remove it when the delivery system requires before loading/release; do not leave an unintended wire through the deployed filter."
+                    ],
+                    [
+                      {
+                        "strong": "7. Position and deploy:"
+                      },
+                      " flush/de-air the matched delivery sheath and position its deployment marker for the selected device and access direction. Reconfirm the lowest renal vein and planned apex on the same respiratory phase. Center the sheath, stabilize the delivery component, and unsheath under fluoroscopy as directed for that filter. Do not assume one filter can be re-sheathed or repositioned like another."
+                    ],
+                    [
+                      {
+                        "strong": "8. Confirm and finish:"
+                      },
+                      " save completion imaging showing filter level, expansion, wall engagement, and tilt; assess renal inflow and extravasation. Do not manipulate a released filter with the delivery wire. Remove the system, obtain access hemostasis, and document device details, renal-vein relationship, and retrieval follow-up."
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Anatomy that changes the plan",
+                  "header": [
+                    "Finding",
+                    "Action"
+                  ],
+                  "rows": [
+                    [
+                      "Retroaortic/circumaortic renal vein",
+                      "Identify every renal inflow; the posterior limb may enter lower. Land below the lowest inflow if adequate room remains. If not, reassess a suprarenal strategy rather than crowding the iliac confluence."
+                    ],
+                    [
+                      "Duplicated IVC",
+                      "Map both limbs and their confluence. Options include filtering both infrarenal limbs or a suitable common suprarenal segment; a lone filter in one limb leaves the other pathway unprotected."
+                    ],
+                    [
+                      "IVC wider than device limit",
+                      "Do not oversize beyond labeling. Reassess another suitable segment/device; bilateral common-iliac filters are a selected specialist alternative, not iliac stents. Measure each vein and preserve internal-iliac inflow."
+                    ],
+                    [
+                      "Thrombus at planned landing zone",
+                      "Avoid deployment into thrombus; assess a patent alternative, including selected suprarenal placement. Document the reason and renal-outflow implications."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "IVC filter insertion: cavography and placement technique",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036384/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Paired filters for anatomic variants",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036346/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Example device-specific deployment and diameter limits",
+                          "href": "https://ifu.cookmedical.com/data/IFU_PDF/I-IGTCFS-425-05EN.PDF"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

@@ -171,7 +171,7 @@
                   {
                     "strong": "Preferred:"
                   },
-                  " local anesthesia."
+                  " local anesthesia; moderate sedation when needed."
                 ]
               ]
             }
@@ -192,12 +192,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -207,6 +201,12 @@
                     "strong": "Review imaging:"
                   },
                   " target cortex/lesion, nearby vessels and collecting system, and a safe needle path."
+                ],
+                [
+                  {
+                    "strong": "Check pathology request:"
+                  },
+                  " confirm requested studies and specimen handling."
                 ],
                 [
                   {
@@ -237,12 +237,6 @@
                     "strong": "Confirm pathology presence:"
                   },
                   " arrange pathology attendance for nonfocal biopsy."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -358,63 +352,188 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the target"
-                  },
-                  " and specimen plan: renal cortex for medical disease, viable solid tissue for a mass."
-                ],
-                [
-                  {
-                    "strong": "2. Position and map the route"
-                  },
-                  " with US/Doppler or CT; native kidneys are often approached prone, transplants supine."
-                ],
-                [
-                  {
-                    "strong": "3. Prep and anesthetize"
-                  },
-                  " the skin and planned tract under imaging guidance."
-                ],
-                [
-                  {
-                    "strong": "4. Advance the biopsy needle"
-                  },
-                  " with the tip visible; confirm the full throw stays within the intended target."
-                ],
-                [
-                  {
-                    "strong": "5. Obtain and assess cores"
-                  },
-                  " using a coached breath-hold when needed; confirm adequacy and correct specimen handling."
-                ],
-                [
-                  {
-                    "strong": "6. Check for bleeding"
-                  },
-                  " on completion imaging, then monitor pain, vitals, and urine during recovery."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the target"
+                      },
+                      " and specimen plan: renal cortex for medical disease, viable solid tissue for a mass."
+                    ],
+                    [
+                      {
+                        "strong": "2. Position and map the route"
+                      },
+                      " with US/Doppler or CT; native kidneys are often approached prone, transplants supine."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize"
+                      },
+                      " the skin and planned tract under imaging guidance."
+                    ],
+                    [
+                      {
+                        "strong": "4. Advance the biopsy needle"
+                      },
+                      " with the tip visible; confirm the full throw stays within the intended target."
+                    ],
+                    [
+                      {
+                        "strong": "5. Obtain and assess cores"
+                      },
+                      " using a coached breath-hold when needed; confirm adequacy and correct specimen handling."
+                    ],
+                    [
+                      {
+                        "strong": "6. Check for bleeding"
+                      },
+                      " on completion imaging, then monitor pain, vitals, and urine during recovery."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Specimen handling"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "Medical renal biopsy:"
+                      },
+                      " coordinate tissue for light microscopy, immunofluorescence, and electron microscopy; do not place all cores in formalin."
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "type": "heading",
-              "text": "Specimen handling"
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "Medical renal biopsy:"
-                  },
-                  " coordinate tissue for light microscopy, immunofluorescence, and electron microscopy; do not place all cores in formalin."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: ultrasound with color Doppler, sterile cover and gel.",
+                    "Core needle: commonly 16G; 18G alternative. Length for skin-to-cortex depth.",
+                    "Devices: BioPince Ultra, Mission, SuperCore, or TEMNO; attending-selected device and throw.",
+                    "BioPince Ultra 16G: 10/15 cm needles; throws 13/23/33 mm yield cores about 9/19/29 mm.",
+                    "Coaxial: optional matched introducer; 15G for compatible 16G systems. Match device and introducer length.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 10 mL syringe, 27-30G skin needle and longer 22G tract needle.",
+                    "Access/dressing: #11 blade, gauze, bandage or gauze/Tegaderm.",
+                    "Specimens: renal pathology collection kit for light microscopy, immunofluorescence, and electron microscopy.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, towels."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Native medical renal biopsy"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map before prep:"
+                      },
+                      " position prone or in a supported oblique position. Scan both kidneys for a posterior lower-pole cortical target; choose the safest window, not a fixed side. Use Doppler to map vessels and exclude intervening colon, pleura, liver, or spleen. Measure skin-to-capsule depth and cortical thickness."
+                    ],
+                    [
+                      {
+                        "strong": "2. Plan the entire throw:"
+                      },
+                      " choose an oblique, tangential course along lower-pole cortex rather than aiming centrally into the sinus. Cortex contains the glomeruli; medulla alone is inadequate for most medical biopsies. Brodel's posterolateral plane is relatively less vascular, not avascular. Keep the full needle excursion clear of sinus vessels, collecting system, and far capsule. Rehearse a reproducible breath-hold and mark the entry."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Raise a lidocaine 1% (10 mg/mL) skin wheal, then infiltrate the tract and immediately superficial to the renal capsule under ultrasound. Allow anesthesia to work and test before biopsy; track total dose rather than injecting an unlimited volume."
+                    ],
+                    [
+                      {
+                        "strong": "4. Set up the device:"
+                      },
+                      " confirm 16G versus 18G, needle length, and selected throw. Test-fire away from the patient. For BioPince Ultra, throw exceeds specimen length; plan for the full 13/23/33 mm excursion. Make a tiny #11 nick if needed. If coaxial, confirm the matched lengths and account for biopsy-needle projection beyond its tip."
+                    ],
+                    [
+                      {
+                        "strong": "5. Position and sample:"
+                      },
+                      " advance in-plane with continuous tip visualization to the planned cortical entry. During the rehearsed breath-hold, reconfirm depth and full throw before firing; do not fire while the kidney is moving. Withdraw the device without dragging an exposed sampling segment through tissue."
+                    ],
+                    [
+                      {
+                        "strong": "6. Confirm cortical adequacy:"
+                      },
+                      " submit each core promptly for renal pathology assessment and glomerular yield. Obtain additional cores only as needed for requested studies; allocate tissue for light microscopy, immunofluorescence, and electron microscopy. Do not place every core in formalin."
+                    ],
+                    [
+                      {
+                        "strong": "7. Check for bleeding:"
+                      },
+                      " after each pass, assess for new hematoma, active Doppler flow along the tract, and worsening pain. At completion save grayscale/Doppler images. Stop for an enlarging hematoma, persistent bleeding, hypotension, or severe pain; obtain urgent assessment rather than additional cores."
+                    ],
+                    [
+                      {
+                        "strong": "8. Dress and recover:"
+                      },
+                      " remove the needle/introducer, apply local pressure as feasible, and dress the small entry site. Follow the existing bed-rest/vital-sign orders; monitor flank pain, hematuria, and hemodynamics. Document device, gauge, throw, passes, specimen allocation, and immediate bleeding assessment."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "KHA-CARI renal biopsy guideline",
+                          "href": "https://onlinelibrary.wiley.com/doi/full/10.1111/nep.13662"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "BioPince Ultra sizes and throw lengths",
+                          "href": "https://www.argonmedical.com/product/biopince-ultra-full-core-biopsy-instrument/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Ultrasound-guided renal biopsy outcomes and technique",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8475169/"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

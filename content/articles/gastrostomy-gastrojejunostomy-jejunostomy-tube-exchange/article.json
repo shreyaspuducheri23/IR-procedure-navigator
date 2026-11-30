@@ -209,18 +209,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " available prior studies for tube course, tip position, and altered surgical anatomy; imaging is not routinely required beforehand."
@@ -242,12 +230,6 @@
                     "strong": "Patient is in SDC/outpatient workflow"
                   },
                   " with discharge plan."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -381,48 +363,235 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "G-tube exchange"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "G-tube exchange"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the setup."
+                      },
+                      " Check tract maturity, tube type, and reason for exchange."
+                    ],
+                    [
+                      {
+                        "strong": "2. Confirm gastric access."
+                      },
+                      " Inject contrast gently; a retracted tube may no longer be intragastric."
+                    ],
+                    [
+                      {
+                        "strong": "3. Preserve the tract."
+                      },
+                      " Secure wire access in the stomach before removal when feasible."
+                    ],
+                    [
+                      {
+                        "strong": "4. Exchange without force."
+                      },
+                      " Deflate the balloon or release retention per device instructions; advance the replacement."
+                    ],
+                    [
+                      {
+                        "strong": "5. Seat the device."
+                      },
+                      " Confirm intragastric retention; fill the balloon per manufacturer instructions without excessive tension."
+                    ],
+                    [
+                      {
+                        "strong": "6. Verify before use."
+                      },
+                      " Confirm gastric contrast filling without leak; document fit, external length, and clearance."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the setup."
-                  },
-                  " Check tract maturity, tube type, and reason for exchange."
-                ],
-                [
-                  {
-                    "strong": "2. Confirm gastric access."
-                  },
-                  " Inject contrast gently; a retracted tube may no longer be intragastric."
-                ],
-                [
-                  {
-                    "strong": "3. Preserve the tract."
-                  },
-                  " Secure wire access in the stomach before removal when feasible."
-                ],
-                [
-                  {
-                    "strong": "4. Exchange without force."
-                  },
-                  " Deflate the balloon or release retention per device instructions; advance the replacement."
-                ],
-                [
-                  {
-                    "strong": "5. Seat the device."
-                  },
-                  " Confirm intragastric retention; fill the balloon per manufacturer instructions without excessive tension."
-                ],
-                [
-                  {
-                    "strong": "6. Verify before use."
-                  },
-                  " Confirm gastric contrast filling without leak; document fit, external length, and clearance."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Replacement: match tube type and French size; G commonly 16-20 Fr, GJ commonly 16-18 Fr. Direct J: match the existing device, not G-tube sizing.",
+                    "Low-profile tube: match measured stoma length; GJ also requires correct jejunal length.",
+                    "Wire: compatible 0.035-inch soft-tip working wire; 180/260 cm for long GJ systems. Use the tube-specified wire size.",
+                    "Reselection: 4-5 Fr angled Kumpe and 0.035-inch angled Glidewire; support wire for delivery.",
+                    "Imaging: fluoroscopy, water-soluble contrast, tubing/adapters, syringes; water flushes.",
+                    "Balloon: empty syringe for deflation; sterile/distilled water and labeled-volume syringe for inflation.",
+                    "Other: water-soluble lubricant, tube-specific introducer/stiffener, stoma measuring device, gauze and dressing.",
+                    "Prep: chlorhexidine-alcohol, sterile gloves/drapes; lidocaine 1% (10 mg/mL) with 27-30G skin needle if needed."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Before removing any tube"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Identify the setup:"
+                      },
+                      " confirm G, GJ, or direct J; balloon, locking pigtail, or internal bumper; French size, external length, placement date, and exchange indication. An early tract, often <4-6 weeks, is potentially immature; healing can take longer. First exchange, uncertain tract, or recent dislodgement requires image-guided assessment, not blind reinsertion."
+                    ],
+                    [
+                      {
+                        "strong": "2. Scout and inject:"
+                      },
+                      " save an initial image and gently inject the feeding lumen to confirm gastric or jejunal filling and exclude leak. A retracted GJ may fill only stomach. If the lumen is occluded, do not force contrast/wire; establish image-guided access before removing the tube. Peritoneal signs or extraluminal contrast stops routine exchange."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and prepare:"
+                      },
+                      " apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes; use sterile gloves. Test the replacement balloon with its labeled water volume, inspect for leakage, then fully deflate. Flush/lubricate the tube and prepare its compatible introducer. Keep the replacement ready before removing the old tube."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "G-tube exchange"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Preserve gastric access:"
+                      },
+                      " pass the compatible wire through the feeding lumen and confirm a soft loop within stomach under fluoroscopy. Never use the balloon inflation port for wire access."
+                    ],
+                    [
+                      {
+                        "strong": "2. Release and exchange:"
+                      },
+                      " fully aspirate balloon water or release the pigtail lock. Remove over the retained wire without traction against resistance. Internal bumpers require their device-specific removal method, not automatic pull-through. Advance the lubricated replacement over the wire; stop for pain or resistance."
+                    ],
+                    [
+                      {
+                        "strong": "3. Confirm before inflation:"
+                      },
+                      " confirm the retention segment is intragastric, with gentle contrast if needed. Inflate using the labeled sterile/distilled-water volume, not air or contrast. Seat gently; leave the external bolster snug without skin compression. Do not upsize solely to treat leakage."
+                    ],
+                    [
+                      {
+                        "strong": "4. Final check:"
+                      },
+                      " remove wire/introducer and inject the feeding lumen. Save gastric filling without extravasation; exclude a balloon in the tract or beyond the pylorus. Document size, external/stoma length, balloon volume, and clearance for use."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "GJ-tube exchange"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Keep jejunal purchase:"
+                      },
+                      " pass the wire through the J-lumen and confirm the soft tip remains beyond Treitz. Deflate the gastric balloon, remove the old tube over the wire, and retain distal access throughout. Do not exchange over a wire coiled only in stomach."
+                    ],
+                    [
+                      {
+                        "strong": "2. If the J-limb has migrated:"
+                      },
+                      " use the angled catheter/Glidewire to reselect the pylorus, traverse duodenum, and enter jejunum. Reduce gastric loops instead of pushing harder. Confirm bowel filling through the catheter, then exchange to a compatible support wire."
+                    ],
+                    [
+                      {
+                        "strong": "3. Advance the replacement:"
+                      },
+                      " load the specified introducer and pass the GJ over the wire under fluoroscopy. Keep the course smooth without a large gastric loop; position the distal feeding tip in jejunum beyond Treitz. Keep the retention balloon inside stomach and fill with its labeled water volume."
+                    ],
+                    [
+                      {
+                        "strong": "4. Check both ports:"
+                      },
+                      " remove wire/introducer; inject G-port for gastric filling and J-port for jejunal filling without leak. Save the whole course and distal tip. Label ports and document feeding clearance; do not connect the J-port to suction."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Direct J-tube exchange"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Maintain small-bowel access:"
+                      },
+                      " confirm the original surgical/IR tube design and tract. Inject to show jejunal lumen, then secure a soft-tip wire distally before releasing retention. Avoid forceful wire advancement into bowel wall."
+                    ],
+                    [
+                      {
+                        "strong": "2. Match and exchange:"
+                      },
+                      " remove over the wire and advance the matched tube without unnecessary tract dilation. For balloon devices, use the J-tube-specific labeled volume; a G-tube balloon volume can obstruct or injure small bowel. Do not inflate in the tract."
+                    ],
+                    [
+                      {
+                        "strong": "3. Confirm and secure:"
+                      },
+                      " after wire removal, inject to confirm intrajejunal filling without leak, kinking, or obstruction. Apply the device-specific securement without excessive tension. Document size, insertion depth, retention volume if present, and clearance before use."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Image-guided feeding-tube exchange",
+                          "href": "https://www.northerncarealliance.nhs.uk/patient-information/patient-leaflets/radiology-guide-your-balloon-retained-feeding-tube-exchange"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "G/GJ/J catheter dysfunction and exchange",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4447882/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Direct jejunostomy tube care",
+                          "href": "https://www.cuh.nhs.uk/patient-information/direct-surgically-placed-jejunostomy-tube-information-for-parentscarers/"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

@@ -181,18 +181,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab. Potassium corrected."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " adrenal vein course, left renal vein anatomy, and accessory hepatic veins/common drainage with the right adrenal vein; avoid hepatic-vein sampling or dilution."
@@ -208,12 +196,6 @@
                     "strong": "BP reasonably controlled"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -470,7 +452,7 @@
                     "Venous sheath: commonly 5 Fr; 6 Fr for the selected catheter setup.",
                     "Catheters: commonly 5 Fr Cobra, Simmons 2 (Sim2), or Mikaelsson; attending preference.",
                     "Imaging: ultrasound probe with sterile cover; fluoroscopy.",
-                    "Local anesthetic: lidocaine, syringe, injection needle.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL), syringe, 27-30G skin-infiltration needle.",
                     "Sampling: 5 mL syringes, labeled lab tubes, saline, contrast, stopcock.",
                     "Sterile supplies: skin prep, gloves, gown, drapes, gauze, dressing."
                   ]
@@ -488,7 +470,7 @@
                       {
                         "strong": "2. Access the right femoral vein:"
                       },
-                      " prep, drape, and infiltrate lidocaine. Under ultrasound, enter the common femoral vein with the 21G needle; advance the 0.018-inch wire and confirm venous course with fluoroscopy."
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Infiltrate lidocaine 1% (10 mg/mL). Under ultrasound, enter the common femoral vein with the 21G needle; advance the 0.018-inch wire and confirm venous course with fluoroscopy."
                     ],
                     [
                       {

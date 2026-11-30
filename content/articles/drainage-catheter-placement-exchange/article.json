@@ -183,12 +183,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -204,12 +198,6 @@
                     "strong": "Appropriate imaging window"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -373,6 +361,24 @@
               "blocks": [
                 {
                   "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: CT with physical or virtual grid; skin marker.",
+                    "Access: 18G needle/coaxial introducer compatible with a 0.035-inch wire; length for measured depth.",
+                    "Working wire: short 0.035-inch Amplatz, soft tip.",
+                    "Drain: MPD, commonly 10.2 Fr; alternatives 8.5, 12, 14 Fr; metal stiffener.",
+                    "Dilator: matched to drain size; scalpel for skin nick.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); syringe; 27-30G skin-infiltration needle; longer needle for deep tract.",
+                    "Sterile supplies: skin prep, gloves, gown, drapes, towels, gauze, dressing.",
+                    "Drainage: specimen container, flush syringe/saline, drainage bag and tubing.",
+                    "Securement: suture and needle driver."
+                  ]
+                },
+                {
+                  "type": "heading",
                   "text": "CT-guided placement"
                 },
                 {
@@ -388,7 +394,7 @@
                       {
                         "strong": "2. Prep and anesthetize:"
                       },
-                      " use sterile gloves/gown, skin prep, drapes, and towels. With lidocaine, syringe, and injection needle, raise a skin wheal and anesthetize the tract."
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Use a sterile gown. With lidocaine 1% (10 mg/mL), syringe, and 27-30G skin-infiltration needle, raise a skin wheal and anesthetize the tract."
                     ],
                     [
                       {

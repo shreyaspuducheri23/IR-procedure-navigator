@@ -184,21 +184,15 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " target nodule and suspicious features, nearby vessels, and a safe needle path."
+                ],
+                [
+                  {
+                    "strong": "Check pathology request:"
+                  },
+                  " confirm requested studies and specimen handling."
                 ],
                 [
                   {
@@ -211,12 +205,6 @@
                     "strong": "Confirm FNA vs core biopsy"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -336,63 +324,145 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the correct nodule"
-                  },
-                  " against prior imaging; document side, location, and size."
-                ],
-                [
-                  {
-                    "strong": "2. Position and scan"
-                  },
-                  " supine with comfortable neck extension; map vessels and choose a visible needle path."
-                ],
-                [
-                  {
-                    "strong": "3. Prep and anesthetize"
-                  },
-                  " as needed; ask the patient to avoid swallowing or talking during each pass."
-                ],
-                [
-                  {
-                    "strong": "4. Sample under ultrasound"
-                  },
-                  " keeping the tip visible within the solid target; use short controlled FNA movements."
-                ],
-                [
-                  {
-                    "strong": "5. Check specimen adequacy"
-                  },
-                  " with on-site cytology when available; sample additional areas as needed and label each nodule separately."
-                ],
-                [
-                  {
-                    "strong": "6. Apply pressure and reassess"
-                  },
-                  " for swelling, bleeding, voice change, or breathing difficulty before discharge."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the correct nodule"
+                      },
+                      " against prior imaging; document side, location, and size."
+                    ],
+                    [
+                      {
+                        "strong": "2. Position and scan"
+                      },
+                      " supine with comfortable neck extension; map vessels and choose a visible needle path."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize"
+                      },
+                      " as needed; ask the patient to avoid swallowing or talking during each pass."
+                    ],
+                    [
+                      {
+                        "strong": "4. Sample under ultrasound"
+                      },
+                      " keeping the tip visible within the solid target; use short controlled FNA movements."
+                    ],
+                    [
+                      {
+                        "strong": "5. Check specimen adequacy"
+                      },
+                      " with on-site cytology when available; sample additional areas as needed and label each nodule separately."
+                    ],
+                    [
+                      {
+                        "strong": "6. Apply pressure and reassess"
+                      },
+                      " for swelling, bleeding, voice change, or breathing difficulty before discharge."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "If core biopsy is selected"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "Confirm a safe throw:"
+                      },
+                      " keep the entire sampling trough and needle excursion within the planned target, clear of posterior structures."
+                    ]
+                  ]
+                }
               ]
             },
             {
-              "type": "heading",
-              "text": "If core biopsy is selected"
-            },
-            {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "Confirm a safe throw:"
-                  },
-                  " keep the entire sampling notch and needle excursion within the planned target, clear of posterior structures."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Ultrasound: high-frequency linear probe with color Doppler; sterile cover and gel.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27G needle; 5-10 mL syringe.",
+                    "FNA: 25G needle, commonly 1.5 inches; 5 mL syringe.",
+                    "Specimens: cytology slides and preservative; separate labels for each nodule.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, drapes, gauze, bandage."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Thyroid nodule FNA"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Localize and plan:"
+                      },
+                      " position supine with comfortable neck extension. Match the nodule to prior imaging and target its suspicious solid component. Map vessels with Doppler; avoid the carotid, internal jugular vein, and trachea. Identify the esophagus posterior/medial to the left lobe and keep the needle tip within the thyroid capsule."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and drape:"
+                      },
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel."
+                    ],
+                    [
+                      {
+                        "strong": "3. Anesthetize:"
+                      },
+                      " raise a skin wheal with lidocaine 1% (10 mg/mL) through a 27G needle. Infiltrate the planned tract to the thyroid capsule under ultrasound."
+                    ],
+                    [
+                      {
+                        "strong": "4. Enter the target:"
+                      },
+                      " attach the 25G needle to a 5 mL syringe and hold it like a dart. Advance through the skin wheal with the tip continuously visible. Ask the patient not to talk or swallow while the needle is in the gland."
+                    ],
+                    [
+                      {
+                        "strong": "5. Sample:"
+                      },
+                      " within the solid target, make short, controlled back-and-forth movements, up to 20 per pass. Keep all movement within the nodule; use minimal suction if needed and release suction before withdrawal to keep the sample in the needle."
+                    ],
+                    [
+                      {
+                        "strong": "6. Check adequacy:"
+                      },
+                      " express each sample onto slides or into cytology preservative promptly. Repeat in different solid portions, up to five passes or until on-site cytology confirms adequacy; label each nodule separately."
+                    ],
+                    [
+                      {
+                        "strong": "7. Finish:"
+                      },
+                      " remove the needle, apply firm gauze pressure until hemostasis, and obtain a post-procedure ultrasound image. Clean and apply a bandage. Assess new swelling, voice change, dysphagia, or breathing difficulty immediately."
+                    ]
+                  ]
+                }
               ]
             }
           ]

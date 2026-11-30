@@ -199,60 +199,10 @@
             {
               "type": "list",
               "items": [
-                [
-                  {
-                    "strong": "Confirm indication."
-                  },
-                  ""
-                ],
-                [
-                  {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
-                    "strong": "Review imaging:"
-                  },
-                  " target location, shortest safe path avoiding fissures/bullae, and nearby vessels."
-                ],
-                [
-                  {
-                    "strong": "Blood pressure is under control"
-                  },
-                  "."
-                ],
-                [
-                  {
-                    "strong": "Assess cardiopulmonary reserve"
-                  },
-                  "."
-                ],
-                [
-                  {
-                    "strong": "Specimen requests confirmed"
-                  },
-                  " (histology, cytopathology, microbiology/cultures as indicated)."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
-                ],
-                [
-                  {
-                    "strong": "Confirm consent:"
-                  },
-                  " discuss the procedure and patient-specific risks; identify a surrogate if needed."
-                ]
+                "Needle path: avoid fissures, bullae, and visible vessels.",
+                "Diaphragm: keep the needle and full biopsy throw clear throughout respiration.",
+                "Breath-hold: confirm the patient can reproduce the planned respiratory phase.",
+                "Pathology: confirm requested studies and specimen containers."
               ]
             }
           ]
@@ -369,7 +319,7 @@
                   {
                     "strong": "Respiratory motion:"
                   },
-                  " lower-lobe and juxtadiaphragmatic targets move most; use a repeatable respiratory phase throughout the biopsy."
+                  " lower-lobe and juxtadiaphragmatic targets move most; use a repeatable respiratory phase throughout the biopsy. Keep the needle path and full biopsy throw clear of the diaphragm and underlying liver/spleen throughout respiration."
                 ]
               ]
             }
@@ -380,54 +330,197 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Lung biopsy"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Lung biopsy"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the biopsy plan:"
+                      },
+                      " target, required tissue, molecular testing, microbiology, and specimen containers."
+                    ],
+                    [
+                      {
+                        "strong": "2. Position the patient:"
+                      },
+                      " create the shortest stable path and rehearse a consistent breath-hold or quiet-breathing instruction."
+                    ],
+                    [
+                      {
+                        "strong": "3. Plan the trajectory:"
+                      },
+                      " use CT to avoid fissures, bullae, vessels, major bronchi, and the diaphragm."
+                    ],
+                    [
+                      {
+                        "strong": "4. Anesthetize to the pleura:"
+                      },
+                      " then advance the coaxial introducer incrementally with imaging confirmation."
+                    ],
+                    [
+                      {
+                        "strong": "5. Sample the target:"
+                      },
+                      " place the tip in viable tissue, minimize pleural passes, and obtain only the cores needed."
+                    ],
+                    [
+                      {
+                        "strong": "6. Confirm specimen adequacy:"
+                      },
+                      " inspect and route tissue before removing access, especially when molecular testing is required."
+                    ],
+                    [
+                      {
+                        "strong": "7. Check for complications:"
+                      },
+                      " inspect the needle tract and obtain immediate imaging for pneumothorax and pulmonary hemorrhage."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the biopsy plan:"
-                  },
-                  " target, required tissue, molecular testing, microbiology, and specimen containers."
-                ],
-                [
-                  {
-                    "strong": "2. Position the patient:"
-                  },
-                  " create the shortest stable path and rehearse a consistent breath-hold or quiet-breathing instruction."
-                ],
-                [
-                  {
-                    "strong": "3. Plan the trajectory:"
-                  },
-                  " use CT to avoid fissures, bullae, vessels, major bronchi, and the diaphragm."
-                ],
-                [
-                  {
-                    "strong": "4. Anesthetize to the pleura:"
-                  },
-                  " then advance the coaxial introducer incrementally with imaging confirmation."
-                ],
-                [
-                  {
-                    "strong": "5. Sample the target:"
-                  },
-                  " place the tip in viable tissue, minimize pleural passes, and obtain only the cores needed."
-                ],
-                [
-                  {
-                    "strong": "6. Confirm specimen adequacy:"
-                  },
-                  " inspect and route tissue before removing access, especially when molecular testing is required."
-                ],
-                [
-                  {
-                    "strong": "7. Check for complications:"
-                  },
-                  " inspect the needle tract and obtain immediate imaging for pneumothorax and pulmonary hemorrhage."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: CT/CT fluoroscopy; skin grid, radiopaque marker, sterile ruler.",
+                    "Core biopsy: commonly 18G with matched 17G coaxial introducer; 20G/19G alternative. Needle length for measured skin-to-target depth.",
+                    "Devices: Mission, TEMNO, SuperCore, Max-Core, or BioPince Ultra; confirm device-specific throw and matched coaxial length.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 10 mL syringe, 27-30G skin needle, longer 22G pleural-infiltration needle.",
+                    "Access: #11 blade; coaxial stylet/hub closure.",
+                    "Specimens: formalin containers; separate sterile sample for cultures and requested molecular/cytology material.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze, dressing.",
+                    "Rescue available: oxygen, monitoring, pleural aspiration set and small-bore chest drain kit.",
+                    "Optional tract seal: autologous blood patch or compatible hydrogel plug; attending-selected technique."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "CT-guided lung core biopsy"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Choose viable target:"
+                      },
+                      " review diagnostic CT and PET when available. Sample the solid viable component, not central necrosis. Confirm histology, molecular testing, cultures, and specimen containers before access; an accessible node or extrapulmonary target may avoid lung puncture."
+                    ],
+                    [
+                      {
+                        "strong": "2. Position and map before prep:"
+                      },
+                      " obtain a planning CT in the intended prone, supine, or oblique position. Favor a short stable path through minimal aerated lung; avoid fissures, bullae, visible vessels, and major bronchi. Map diaphragm excursion for basal lesions; the needle and full throw must remain clear of diaphragm, liver, and spleen. Enter above the rib to avoid the intercostal bundle."
+                    ],
+                    [
+                      {
+                        "strong": "3. Rehearse breathing:"
+                      },
+                      " use the same comfortable breath-hold or quiet respiratory phase for planning, advancement, and firing. Avoid an inconsistent deep inspiration. Keep the needle path visible in the chosen CT plane; reimage after any patient shift or respiratory mismatch."
+                    ],
+                    [
+                      {
+                        "strong": "4. Prep and anesthetize:"
+                      },
+                      " apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves and gown. Raise a skin wheal with lidocaine 1% (10 mg/mL), then infiltrate the chest-wall tract and immediately superficial to parietal pleura under CT guidance. Track total dose; wait and test before pleural puncture."
+                    ],
+                    [
+                      {
+                        "strong": "5. Place the coaxial:"
+                      },
+                      " make a tiny #11 skin nick. Advance with stylet seated, checking depth and direction on sequential CT. Cross pleura once where feasible, avoiding a shallow tangential crossing. Seat the introducer tip at the planned target edge so the selected biopsy throw samples viable tissue without reaching vessels, bronchi, or far pleura. Never advance with an unlocalized tip."
+                    ],
+                    [
+                      {
+                        "strong": "6. Sample with the system closed:"
+                      },
+                      " confirm the actual forward excursion before each pass; trough/core length is not total throw. Hold the introducer steady and obtain the necessary cores during the rehearsed respiratory phase. Replace the stylet or approved hub closure immediately between passes; never leave an open coaxial hub. Pause for coughing, hemoptysis, or new respiratory motion."
+                    ],
+                    [
+                      {
+                        "strong": "7. Assess adequacy and bleeding:"
+                      },
+                      " route tissue promptly and obtain additional cores only if needed. Reimage for tract hemorrhage or pneumothorax before further sampling. If the lung has shifted away from the introducer, stop rather than firing across pleural air. Significant hemoptysis: stop, support oxygenation, place biopsy side down when feasible, and urgently escalate airway/bleeding care."
+                    ],
+                    [
+                      {
+                        "strong": "8. Withdraw and check:"
+                      },
+                      " use an attending-selected tract seal if planned, then remove the introducer and dress. Obtain immediate CT for pneumothorax, hemorrhage, and pleural fluid; continue the existing recovery/CXR orders because pneumothorax can be delayed. Treat symptomatic or enlarging pneumothorax with prompt assessment for aspiration/drainage. Sudden neurologic change, chest pain, or collapse raises concern for air embolism: emergency response, high-concentration oxygen, and urgent hyperbaric consultation."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Fiducials, when requested"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Confirm marker type, number, spacing, and target relationship with radiation oncology before puncture. Use the matched delivery needle, avoid vessels, and save final CT documenting marker positions; do not substitute biopsy-device deployment steps."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "KSTR transthoracic biopsy guideline",
+                          "href": "https://kjronline.org/DOIx.php?id=10.3348%2Fkjr.2020.0137"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "CT-guided biopsy technique and closed-hub precautions",
+                          "href": "https://www.kjronline.org/DOIx.php?id=10.3348%2Fkjr.2012.13.2.210"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Coaxial needle sizes and pneumothorax factors",
+                          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6479149/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "CT-guided lung biopsy: tract sealing and complications",
+                          "href": "https://pubs.rsna.org/doi/10.1148/radiol.243593"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

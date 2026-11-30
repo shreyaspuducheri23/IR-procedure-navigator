@@ -188,12 +188,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -209,12 +203,6 @@
                     "strong": "Access route:"
                   },
                   " prefer transhepatic access when safe. If INR/platelets are outside target range, review correction and consider transperitoneal access with the attending."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -421,6 +409,18 @@
               "collapsible": true,
               "blocks": [
                 {
+                  "type": "callout",
+                  "variant": "caution",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "items": [
+                        "Contrast: small-volume, gentle injections only. Avoid overdistending the gallbladder/biliary tree; raised pressure can provoke bacteremia, cholangitis, or sepsis."
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "heading",
                   "text": "Tools and sizes"
                 },
@@ -433,7 +433,7 @@
                     "Drain: 8.5 or 10.2 Fr locking pigtail (MPD/Dawson-Mueller).",
                     "Dilator: matched to drain size; blunt metal catheter stiffener.",
                     "Imaging: ultrasound probe/sterile cover; fluoroscopy.",
-                    "Local anesthetic: lidocaine, syringe, injection needle.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL), syringe, 27-30G skin-infiltration needle.",
                     "Sterile supplies: gloves, gown, skin prep, drapes, towels, gauze.",
                     "Scalpel: #11 blade.",
                     "Injection/sampling: saline, contrast, syringes, specimen container.",
@@ -454,7 +454,7 @@
                       {
                         "strong": "2. Prep and anesthetize:"
                       },
-                      " confirm antibiotic coverage. Use sterile gloves/gown, skin prep, drapes, and towels. Visualize the gallbladder with ultrasound; infiltrate lidocaine along the tract and hepatic capsule."
+                      " Confirm antibiotic coverage. Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Use a sterile gown. Visualize the gallbladder with ultrasound; infiltrate lidocaine 1% (10 mg/mL) along the tract and hepatic capsule."
                     ],
                     [
                       {

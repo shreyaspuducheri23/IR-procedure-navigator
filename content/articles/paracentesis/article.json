@@ -184,18 +184,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " ultrasound fluid pocket, intervening bowel, and abdominal wall vessels."
@@ -205,12 +193,6 @@
                     "strong": "Check what primary team has ordered"
                   },
                   " fluid to be sent for: cell count with differential, albumin + total protein, cultures, cytology, etc."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -284,6 +266,12 @@
               "caption": "Paracentesis cross-section schematic. Confirm the fluid pocket and needle path on patient-specific imaging."
             },
             {
+              "type": "image",
+              "src": "images/parietal-peritoneum-anesthesia.png",
+              "alt": "Abdominal-wall cross-section showing lidocaine spread immediately superficial to the parietal peritoneum above ascites.",
+              "caption": "Local anesthetic spread immediately superficial to the sensitive parietal peritoneum."
+            },
+            {
               "type": "heading",
               "text": "Paracentesis"
             },
@@ -329,54 +317,195 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Paracentesis"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Paracentesis"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the plan:"
+                      },
+                      " diagnostic versus therapeutic drainage, requested studies, and the intended volume."
+                    ],
+                    [
+                      {
+                        "strong": "2. Find the pocket:"
+                      },
+                      " use ultrasound in multiple planes to assess fluid depth, abdominal-wall thickness, and nearby organs."
+                    ],
+                    [
+                      {
+                        "strong": "3. Check the tract:"
+                      },
+                      " apply color Doppler and select a site without abdominal-wall vessels."
+                    ],
+                    [
+                      {
+                        "strong": "4. Prep and anesthetize:"
+                      },
+                      " maintain the mapped position and anesthetize through the abdominal wall to the peritoneum."
+                    ],
+                    [
+                      {
+                        "strong": "5. Enter the fluid:"
+                      },
+                      " use real-time ultrasound for a small or difficult pocket, confirm free return, and advance the catheter without forcing it."
+                    ],
+                    [
+                      {
+                        "strong": "6. Collect and drain:"
+                      },
+                      " fill the requested specimen tubes first, then drain while monitoring pain, flow, and hemodynamics."
+                    ],
+                    [
+                      {
+                        "strong": "7. Finish and replace albumin:"
+                      },
+                      " remove the catheter, dress the site, and document volume/appearance. For cirrhotic ascites with >5 L removed, give IV albumin 6-8 g per liter of total fluid removed per local protocol."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the plan:"
-                  },
-                  " diagnostic versus therapeutic drainage, requested studies, and the intended volume."
-                ],
-                [
-                  {
-                    "strong": "2. Find the pocket:"
-                  },
-                  " use ultrasound in multiple planes to assess fluid depth, abdominal-wall thickness, and nearby organs."
-                ],
-                [
-                  {
-                    "strong": "3. Check the tract:"
-                  },
-                  " apply color Doppler and select a site without abdominal-wall vessels."
-                ],
-                [
-                  {
-                    "strong": "4. Prep and anesthetize:"
-                  },
-                  " maintain the mapped position and anesthetize through the abdominal wall to the peritoneum."
-                ],
-                [
-                  {
-                    "strong": "5. Enter the fluid:"
-                  },
-                  " use real-time ultrasound for a small or difficult pocket, confirm free return, and advance the catheter without forcing it."
-                ],
-                [
-                  {
-                    "strong": "6. Collect and drain:"
-                  },
-                  " fill the requested specimen tubes first, then drain while monitoring pain, flow, and hemodynamics."
-                ],
-                [
-                  {
-                    "strong": "7. Finish and replace albumin:"
-                  },
-                  " remove the catheter, dress the site, and document volume/appearance. For cirrhotic ascites with >5 L removed, give IV albumin 6-8 g per liter of total fluid removed per local protocol."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Ultrasound: curvilinear probe; linear probe with color Doppler; sterile cover and gel.",
+                    "Drainage system: 5 Fr Yueh catheter with 19G needle; 7 or 10 cm length.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 10 mL syringe; 27-30G skin needle and 22G deep-infiltration needle.",
+                    "Access: #11 blade; sterile gloves, drape, and skin prep.",
+                    "Drainage: extension tubing, stopcock, vacuum bottles or gravity bag; specimen containers.",
+                    "Dressing: gauze and adhesive dressing."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Drainage apparatus options"
+                },
+                {
+                  "type": "table",
+                  "header": [
+                    "Device",
+                    "Size / length",
+                    "Use"
+                  ],
+                  "rows": [
+                    [
+                      "Yueh",
+                      "5 Fr catheter over 19G needle; 7 / 10 cm",
+                      "Diagnostic or therapeutic drainage; remove needle and leave flexible catheter."
+                    ],
+                    [
+                      "One-Step",
+                      "5 Fr catheter over 19G needle; 7 cm slip-fit configuration",
+                      "Alternative catheter-over-needle drainage system."
+                    ],
+                    [
+                      "Thora-Para",
+                      "5 Fr over 19G or 8 Fr over 18G",
+                      "Dedicated drainage system; valved configurations available."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Paracentesis"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm drainage plan:"
+                      },
+                      " diagnostic, therapeutic, or both; identify requested fluid studies. Ask the patient to void before a low anterior approach."
+                    ],
+                    [
+                      {
+                        "strong": "2. Position and survey:"
+                      },
+                      " supine; tilt toward the access side to deepen a shallow pocket. Survey with the curvilinear probe. Start in the left lower quadrant/flank, superomedial to the ASIS; the right lower quadrant/flank is an alternative after identifying the cecum and mobile bowel."
+                    ],
+                    [
+                      {
+                        "strong": "3. Map the tract:"
+                      },
+                      " use the linear probe and color Doppler to avoid abdominal-wall vessels. Check depth and bowel excursion through a full respiratory cycle. Mark the site without changing patient position."
+                    ],
+                    [
+                      {
+                        "strong": "4. Prep and anesthetize:"
+                      },
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. With lidocaine 1% (10 mg/mL), raise a skin wheal and infiltrate the planned tract through subcutaneous tissue and fascia. Under ultrasound, deposit anesthetic immediately superficial to the echogenic parietal peritoneum; this sensitive layer needs adequate anesthesia."
+                    ],
+                    [
+                      {
+                        "strong": "5. Enter the pocket:"
+                      },
+                      " make a tiny #11 skin nick if needed. Advance the 5 Fr Yueh/19G needle through the anesthetized tract under ultrasound, near-perpendicular when the safe window permits. Keep the tip visible and confirm free ascitic return before advancing the catheter over the needle."
+                    ],
+                    [
+                      {
+                        "strong": "6. Remove the needle:"
+                      },
+                      " stabilize the catheter at the skin while withdrawing the metal needle. Do not reinsert the needle into the catheter. Cover the hub to limit leakage, then connect the stopcock and extension tubing."
+                    ],
+                    [
+                      {
+                        "strong": "7. Collect and drain:"
+                      },
+                      " collect diagnostic specimens first, then connect vacuum drainage or a gravity bag. Keep the catheter within free fluid, away from bowel; reassess with ultrasound as the pocket collapses. Stop suction for pain, dizziness, or lost flow and check the catheter position."
+                    ],
+                    [
+                      {
+                        "strong": "8. Finish:"
+                      },
+                      " obtain a post-drainage ultrasound image, remove the catheter, and dress the site. Record fluid appearance and total volume removed."
+                    ],
+                    [
+                      {
+                        "strong": "9. Replace albumin:"
+                      },
+                      " for cirrhotic ascites with >5 L removed, give IV albumin 7 g per liter of total ascites removed (within the recommended 6-8 g/L range). Calculate in grams, not a fixed bottle volume."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Device reference"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Cook Yueh centesis catheter specifications",
+                          "href": "https://mobileportfolio.cookmedical.com/public/21382/21382"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

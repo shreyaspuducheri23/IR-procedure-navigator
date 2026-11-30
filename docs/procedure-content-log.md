@@ -1,22 +1,44 @@
 # Procedure Content Log
 
-Last audited: 2026-11-22.
+Last audited: 2026-11-23.
 
 Internal working log; not displayed on the website. Update after any detailed-step or image addition, move, or removal. Presence does not imply faculty approval or public deployment. Do not count empty Detailed steps placeholders.
 
 ## Authored Detailed Steps
 
+- TIPS Creation: tools, ICE-versus-IVUS table and seventeen phased detailed steps; portal targeting, calibrated stent sizing, deployment, direct pressures and indication-specific endpoints. Corrected erroneous Quick-step pressure targets; pre/post orders and images unchanged. Device safety section and associated recall reference removed at user request.
+
+- Thoracentesis: tools and eight detailed ultrasound-guided steps; dynamic diaphragm/lung window, pleural anesthesia, closed-system sampling, controlled drainage and symptom stop criteria. Quick steps and conditional CXR/orders retained; no new images.
+- Nephrostomy Tube Placement: tools and nine detailed steps; posterior calyceal access, low-pressure urgent infected-system decompression, small-pigtail selection, and drainage checks. Quick steps/orders retained; no new images.
+- Safety wording: low-volume/low-pressure contrast cautions in both cholecystostomy and both biliary guides; no aspiration through bowel-communicating internal-external biliary drains.
+- Lung Biopsy/Fiducial Placement: tools and eight detailed CT-guided core-biopsy steps; full-throw/diaphragm planning, respiratory reproducibility, closed coaxial hub, tissue allocation, and complication checks. Separate brief fiducial planning note. Quick steps/orders retained; no new images.
+- G/GJ/J Tube Exchange: tools, common setup, and separate G, GJ, and direct J exchange branches. Includes tract assessment, distal wire purchase, retention-device distinctions, balloon checks, migrated GJ rescue, and lumen-specific contrast confirmation. Quick steps/orders retained; no new images.
+- Kidney Biopsy: native medical renal biopsy tools and eight detailed steps; posterior lower-pole cortical trajectory, Brodel plane, full-throw planning, capsular anesthesia, specimen allocation, and bleeding checks. Quick steps/orders retained; no new images.
+- IVC Filter Removal: tools and eight standard superior-hook retrieval steps; clot assessment, coaxial sheath technique, stop criteria, device inspection and completion cavography. Quick steps/orders retained; advanced retrieval techniques not added. No new images.
+- IVC Filter Placement: tools, eight detailed steps, calibrated measurement and variant-anatomy table. Clarifies wire support versus embolic protection and filters versus iliac stents. Quick steps/orders retained; no new images.
+- G/GJ Tube Placement: push-type tools, nine G-tube steps and four GJ extension steps; barium colon mapping, insufflation/glucagon, gastropexy, matched dilation, and separate lumen confirmation. Quick steps/orders retained; no new images. Direct jejunostomy not covered by these transgastric steps.
+- Biliary Drain Placement: fresh access tools, right/left route comparison, ten detailed steps, and supplied internal-external side-hole diagram. Quick steps/orders and separate exchange guide unchanged.
+- Cholecystostomy Tube Exchange/Removal: exchange-specific tools and eight detailed steps added; plastic cannula tee-off and 2-0 Prolene Roman-sandal 4/4/4/7 securement. Quick steps, removal instructions, and orders retained. No new images.
+- Fistulogram: `content/articles/fistulogram/article.json`; user-supplied tools, eight detailed steps, wire-selection and illustrative balloon-sizing tables. Quick steps retained. Two supplied diagrams added inline; balloon withdrawal over retained wire followed by injury-check venography clarified.
 - Adrenal Vein Sampling: `content/articles/adrenal-vein-sampling/article.json`.
-- Arteriogram with Possible Embolization: `content/articles/arteriogram/article.json`.
+- Arteriogram with Possible Embolization: `content/articles/arteriogram/article.json`; Tools and sizes added above detailed steps.
 - Cholecystostomy Tube Placement: `content/articles/cholecystostomy-tube-placement-exchange/article.json`.
-- Drainage Catheter Placement: `content/articles/drainage-catheter-placement-exchange/article.json`.
+- Drainage Catheter Placement: `content/articles/drainage-catheter-placement-exchange/article.json`; compact Tools and sizes above detailed steps, with existing inline tool instructions retained.
+- Paracentesis: detailed tools and nine steps; Quick steps retained. Lidocaine concentration standardized in authored article Detailed steps to 1% (10 mg/mL).
+- Joint/Soft Tissue Collection Aspiration: `content/articles/joint-soft-tissue-collection-aspiration/article.json`; detailed steps and needle-size chart, also referenced under Tools and Systems > Needles. No images yet.
 - Superficial Lymph Node Biopsy: `content/articles/superficial-lymph-node-biopsy/article.json`.
+- Thyroid Biopsy: tools and seven detailed FNA steps; Quick steps retained. Standardized prep/drape wording and 27-30G skin-anesthesia needles across authored detailed guides; deeper infiltration needles retained.
+- Soft Tissue Mass Biopsy: `content/articles/soft-tissue-mass-biopsy/article.json`; detailed core-biopsy workflow. Device appendix pages under Tools and Systems > Biopsy devices; no device images added yet.
 - Tunneled Line Placement/Exchange: `content/articles/tunneled-line-placement-exchange/article.json`.
-- Port Removal: standalone stepwise guide; inspect current article/route when editing.
+- Port Removal: consolidated into `content/articles/port-removal/article.json`; full pre/intra/post guide plus the former standalone tools and eleven detailed removal steps. Duplicate library card removed; `/port-removal` redirects to the article.
+- Port Placement: `content/articles/port-placement/article.json`; Vaccess 8 Fr tools and twelve detailed right-IJ placement steps. Quick steps retained. User-confirmed service lock: 3 mL heparin 100 units/mL. No new images.
 - Tunneled Dialysis Catheter (formerly TDC Removal): tools populated; Prep and Removal steps pending. Separate from TDC placement.
 
 ## Images Integrated With Detailed Steps
 
+- G/GJ Tube Placement: access-window diagram removed from Detailed steps at user request. Approved rib-free image with lower coronal G/GJ panels and corrected continuous GJ course appears only in Anatomy as `images/gastrostomy-access-and-tube-positions-coronal.png`. Older versions retained but no longer displayed.
+- Biliary Drain Placement: `images/internal-external-sideholes.png` beside bypass positioning; user-supplied schematic unchanged.
+- Fistulogram: `images/antegrade-access-circuit.png` after circuit imaging; `images/angioplasty-balloon-dimensions.png` after angioplasty. User-supplied diagrams, unchanged.
 - Adrenal Vein Sampling: three clinical venograms, beside right-sided confirmation, left renal selection, and left adrenal confirmation. Separate gallery removed.
 - Cholecystostomy Tube Placement: transhepatic-access ultrasound and gallbladder pigtail fluoroscopy, beside access and pigtail confirmation.
 
@@ -92,6 +114,7 @@ Article: `content/articles/nephrostomy-tube-placement/article.json`.
 
 ### Paracentesis
 Article: `content/articles/paracentesis/article.json`.
+- `images/parietal-peritoneum-anesthesia.png`: Supplied anatomy illustration showing anesthetic spread immediately superficial to the parietal peritoneum.
 - `images/paracentesis-anatomy.png`: Paracentesis anatomy schematic. Select the entry site using patient-specific ultrasound rather than a fixed surface landmark.
 - `images/paracentesis-cross-section.png`: Paracentesis cross-section schematic. Confirm the fluid pocket and needle path on patient-specific imaging.
 

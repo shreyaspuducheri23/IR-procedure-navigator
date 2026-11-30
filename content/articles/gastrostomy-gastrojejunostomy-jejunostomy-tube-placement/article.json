@@ -218,12 +218,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
                     "strong": "Review anticoagulation:"
                   },
                   " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
@@ -239,12 +233,6 @@
                     "strong": "Assess the planned abdominal skin site"
                   },
                   " for active infection or overlying medical devices, such as leads or pacers."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -318,9 +306,9 @@
           "blocks": [
             {
               "type": "image",
-              "src": "images/gastrostomy-access-anatomy.png",
-              "alt": "Illustration of gastric access anatomy, adjacent vessels, G-tube positioning, and a transgastric tube course through the pylorus to the distal duodenum.",
-              "caption": "Gastric access anatomy. The bottom-right panel illustrates the course to the distal duodenum, not final jejunal tip positioning. Confirm anatomy and tube position on patient-specific imaging."
+              "src": "images/gastrostomy-access-and-tube-positions-coronal.png",
+              "alt": "Rib-free access-window diagram with upper anterior and sagittal access panels, lower coronal G-tube position, and continuous GJ course from stomach through pylorus and duodenum into jejunum; retention balloon remains in stomach.",
+              "caption": "Simplified AI-generated schematic: candidate access window and G/GJ positions. Confirm anatomy and tube position on patient-specific imaging; GJ tip must extend beyond the duodenojejunal junction."
             },
             {
               "type": "heading",
@@ -368,48 +356,210 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "G-tube placement - direct radiologic technique"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "G-tube placement - direct radiologic technique"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map a safe window."
+                      },
+                      " Review imaging and identify the stomach, colon, liver, and access trajectory."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prepare and distend."
+                      },
+                      " Confirm antibiotics and airway plan; insufflate through a nasogastric or orogastric tube with confirmed gastric position."
+                    ],
+                    [
+                      {
+                        "strong": "3. Recheck and appose."
+                      },
+                      " Reassess the window after distention; place gastropexy anchors for the selected technique."
+                    ],
+                    [
+                      {
+                        "strong": "4. Enter the stomach."
+                      },
+                      " Confirm intragastric needle position, then secure a guidewire in the lumen."
+                    ],
+                    [
+                      {
+                        "strong": "5. Place the tube."
+                      },
+                      " Dilate over the wire; position and deploy the retention device inside the stomach."
+                    ],
+                    [
+                      {
+                        "strong": "6. Confirm and secure."
+                      },
+                      " Check contrast filling without leak; avoid excessive tension and document feeding clearance and anchor care."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Map a safe window."
-                  },
-                  " Review imaging and identify the stomach, colon, liver, and access trajectory."
-                ],
-                [
-                  {
-                    "strong": "2. Prepare and distend."
-                  },
-                  " Confirm antibiotics and airway plan; insufflate through a nasogastric or orogastric tube with confirmed gastric position."
-                ],
-                [
-                  {
-                    "strong": "3. Recheck and appose."
-                  },
-                  " Reassess the window after distention; place gastropexy anchors for the selected technique."
-                ],
-                [
-                  {
-                    "strong": "4. Enter the stomach."
-                  },
-                  " Confirm intragastric needle position, then secure a guidewire in the lumen."
-                ],
-                [
-                  {
-                    "strong": "5. Place the tube."
-                  },
-                  " Dilate over the wire; position and deploy the retention device inside the stomach."
-                ],
-                [
-                  {
-                    "strong": "6. Confirm and secure."
-                  },
-                  " Check contrast filling without leak; avoid excessive tension and document feeding clearance and anchor care."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: fluoroscopy; ultrasound/Doppler with sterile cover and gel.",
+                    "Insufflation: NG/OG tube or 4-5 Fr catheter with 0.035-inch wire for guided gastric access; air syringe/tubing.",
+                    "Gastropexy: T-fastener kit (pexy clips), commonly 3 anchors; central access needle, often 18G.",
+                    "Wire: 0.035-inch stiff working wire with atraumatic tip; matched kit wire.",
+                    "G-tube: commonly 16-18 Fr balloon-retained push-type tube; telescoping dilator and compatible peel-away sheath.",
+                    "GJ: commonly 16-18 Fr tube; 4-5 Fr angled Kumpe catheter, 0.035-inch angled Glidewire, exchange-length support wire.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin needle, longer deep-infiltration needle.",
+                    "Glucagon: 0.5 mg IV for gastric relaxation when appropriate; check contraindications.",
+                    "Other: #11 blade, contrast, saline, sterile water for balloon, syringes, stopcock, drainage bag, dressing.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Push-type gastrostomy"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map the window:"
+                      },
+                      " review CT for stomach, transverse colon, left liver, ascites, and prior surgery. Confirm the ordered night-before barium was given; by procedure time it should outline colon, not serve as gastric distention. On scout, identify the colon before choosing a puncture site. No safe window means no blind puncture."
+                    ],
+                    [
+                      {
+                        "strong": "2. Establish gastric access:"
+                      },
+                      " confirm NG/OG position in the stomach; if absent, place a catheter under fluoroscopy before insufflation. Confirm antibiotic and airway coverage. Head/neck cancer, severe dysphagia, or inability to cooperate may require anesthesia rather than moderate sedation."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Infiltrate lidocaine 1% (10 mg/mL) at the anchor sites and planned tube tract."
+                    ],
+                    [
+                      {
+                        "strong": "4. Distend the stomach:"
+                      },
+                      " insufflate air through the gastric tube until the anterior stomach is opposed to the abdominal wall. Glucagon 0.5 mg IV can reduce gastric motility and help maintain distention; it does not replace insufflation. Avoid with pheochromocytoma or insulinoma; check glucose in diabetes. Reassess the window after distention and replenish air as it escapes."
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "5. Place gastropexy anchors:"
+                      },
+                      " select anterior gastric body away from the costal margin and epigastric vessels, with colon/liver excluded by fluoroscopy and ultrasound. For GJ, choose an antral-directed tract that facilitates pyloric passage. Place commonly three T-fasteners around the central entry site. Confirm gastric entry by air aspiration/contrast before deploying each anchor; appose gently without skin blanching. Confirm secure apposition before dilation."
+                    ],
+                    [
+                      {
+                        "strong": "6. Enter centrally:"
+                      },
+                      " puncture between the anchors with the kit needle, commonly 18G. Confirm air aspiration and intragastric contrast, then advance the 0.035-inch wire and form a broad loop in the stomach. Keep the wire intraluminal; a tangential needle can dissect the wall despite apparent air return."
+                    ],
+                    [
+                      {
+                        "strong": "7. Dilate the tract:"
+                      },
+                      " make a small #11 nick and dilate over the retained wire with the matched introducer system. Keep the stomach apposed and watch for wire displacement. Tube diameter is not sheath/dilator diameter: for the Avanos introducer example, 16 Fr tube requires 20 Fr dilation and 18 Fr tube requires 22 Fr dilation."
+                    ],
+                    [
+                      {
+                        "strong": "8. Place the G-tube:"
+                      },
+                      " test the retention balloon before insertion. Advance the tube through the peel-away over the wire; confirm the balloon segment is entirely intragastric before inflating with the device-labeled sterile-water volume. Peel the sheath, gently seat the balloon against the gastric wall, and leave the external bolster snug without compressing skin."
+                    ],
+                    [
+                      {
+                        "strong": "9. Confirm and finish:"
+                      },
+                      " remove wire/introducer and inject water-soluble contrast through the feeding lumen. Save gastric filling without extravasation; confirm the balloon is not in the tract or pylorus. Connect the ordered drainage setup. Document tube size, balloon volume, external length, feeding clearance, and the device-specific anchor-release plan. Gastropexy anchors are not next-day vascular retention sutures."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "For primary GJ placement"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Cross before final tube placement:"
+                      },
+                      " through the secured gastric access, use the 4-5 Fr angled catheter and Glidewire to select the pylorus, traverse the duodenal C-loop, and enter jejunum beyond the ligament of Treitz. Reduce redundant catheter/wire loops in the stomach rather than pushing harder."
+                    ],
+                    [
+                      {
+                        "strong": "2. Establish distal support:"
+                      },
+                      " confirm jejunal position with a gentle contrast injection through the catheter. Exchange to a sufficiently long support wire with its soft tip well within bowel; avoid wall tenting or advancing a stiff tip against resistance."
+                    ],
+                    [
+                      {
+                        "strong": "3. Advance the GJ:"
+                      },
+                      " dilate for the selected tube and advance over the wire under fluoroscopy. Keep the jejunal limb beyond Treitz without a large gastric loop; seat the retention balloon in the stomach, not the duodenum. Inflate with the labeled sterile-water volume and adjust the bolster without tension."
+                    ],
+                    [
+                      {
+                        "strong": "4. Confirm both lumens:"
+                      },
+                      " inject the G-port to confirm gastric filling and the J-port to confirm jejunal filling without leak. Save images showing the gastric retention balloon and distal jejunal tip. Label G for gastric drainage/venting and J for jejunal feeding; document clearance before use."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Avanos introducer: matching tube and dilation sizes",
+                          "href": "https://avanos.com/our-brands/specialty-nutrition-systems/avanos-initial-placement-kit/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Glucagon prescribing information",
+                          "href": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/201849Orig1s024lbl.pdf"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]

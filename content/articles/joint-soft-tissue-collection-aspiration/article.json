@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "id": "joint-soft-tissue-collection-aspiration",
+  "title": "Joint/Soft Tissue Collection Aspiration",
+  "category": "drain-tube",
+  "status": "complete",
+  "bleedRisk": "low",
+  "keywords": [
+    "joint",
+    "soft tissue",
+    "aspiration",
+    "arthrocentesis",
+    "effusion",
+    "collection",
+    "Yueh"
+  ],
+  "summary": "Ultrasound-guided joint or soft-tissue fluid aspiration.",
+  "lastReviewed": null,
+  "provenance": [],
+  "reviewNotes": [],
+  "sections": [
+    {
+      "id": "pre",
+      "kind": "pre",
+      "title": "Pre-procedure",
+      "subsections": [
+        {
+          "id": "indication",
+          "title": "Indication",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Indications"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Diagnostic fluid sampling for infection, crystals, or an unexplained collection.",
+                "Symptomatic joint effusion or accessible soft-tissue collection."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Contraindications"
+            },
+            {
+              "type": "list",
+              "items": [
+                "No safe target/path or inability to cooperate safely.",
+                "Avoid traversing cellulitis into a joint; discuss an alternate route for urgent suspected septic arthritis."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anticoagulation",
+          "title": "Anticoagulation",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "caution",
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    "Low bleeding risk.",
+                    [
+                      {
+                        "link": {
+                          "text": "Open anticoagulation table",
+                          "articleId": "anticoagulation-table"
+                        }
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Hold"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Warfarin: no holding requirement.",
+                    "Heparin: no holding requirement.",
+                    "Lovenox: no holding requirement.",
+                    "DOACs: no holding requirement.",
+                    "Plavix: no holding requirement.",
+                    "Aspirin: no holding requirement."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "caution",
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    "Low risk for routine joint/superficial collection aspiration. Deep noncompressible targets or catheter drainage require separate risk assessment."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "labs",
+          "title": "Labs",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "No labs are routinely ordered. No CBC is indicated.",
+                "If the patient is on warfarin, order an INR. INR must be < 3."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pre-procedure-orders",
+          "title": "Pre-procedure orders",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Routine orders"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Vital signs per routine.",
+                "PIV placement."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sedation",
+          "title": "Sedation",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "strong": "Preferred:"
+                  },
+                  " local anesthesia."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "strong": "Confirm indication."
+                  },
+                  ""
+                ],
+                [
+                  {
+                    "strong": "Review imaging:"
+                  },
+                  " fluid pocket, depth, loculations, and Doppler-mapped vessel-free path."
+                ],
+                [
+                  {
+                    "strong": "Confirm specimen plan:"
+                  },
+                  " joint fluid studies versus soft-tissue cultures; arrange containers before starting."
+                ],
+                [
+                  {
+                    "strong": "Confirm consent and positioning:"
+                  },
+                  " side/site, local-anesthetic tolerance, and ability to remain still."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "consent",
+          "title": "Consent",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Procedure"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Joint/Soft Tissue Collection Aspiration"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Common risks"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Infection.",
+                "Bleeding.",
+                "Injury to nearby structures.",
+                "Need for repeat aspiration."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intra",
+      "kind": "intra",
+      "title": "Intra-procedure",
+      "subsections": [
+        {
+          "id": "anatomy",
+          "title": "Anatomy",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "strong": "Joint:"
+                  },
+                  " identify the synovial recess, effusion, cartilage, and tendons."
+                ],
+                [
+                  {
+                    "strong": "Soft tissue:"
+                  },
+                  " define collection margins, septations, vessels, and adjacent nerves."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "procedural-steps",
+          "title": "Procedural steps",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map the target:"
+                      },
+                      " confirm the fluid pocket and a Doppler-negative needle path."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and anesthetize:"
+                      },
+                      " sterile prep, skin wheal, and ultrasound-guided tract anesthesia."
+                    ],
+                    [
+                      {
+                        "strong": "3. Aspirate under ultrasound:"
+                      },
+                      " select needle for depth/viscosity, maintain tip visualization, and collect ordered specimens."
+                    ],
+                    [
+                      {
+                        "strong": "4. Finish:"
+                      },
+                      " remove the needle, apply pressure, save a post-procedure ultrasound image, and dress."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Imaging: ultrasound with Doppler; sterile probe cover and gel.",
+                    "Aspiration needle: 16-25G; choose gauge by fluid viscosity and target size (below). Length for measured depth.",
+                    "Alternative for suitable soft-tissue pockets: Yueh catheter, commonly 5 Fr over 19G needle, 7 or 10 cm.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL), syringe, 27-30G skin-infiltration needle.",
+                    "Aspiration: 10-20 mL syringe; larger syringe for a large effusion; specimen tubes/sterile cup.",
+                    "Sterile supplies: gloves, skin prep, drapes, gauze, bandage/dressing."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Aspiration needle selection",
+                  "header": [
+                    "Gauge",
+                    "Common use"
+                  ],
+                  "rows": [
+                    [
+                      "16-18G",
+                      "Large bore: thick/viscous fluid or pus; larger accessible collections. Loculations may still require catheter drainage."
+                    ],
+                    [
+                      "18-20G",
+                      "Common joint-aspiration range; routine effusions and moderate-viscosity fluid."
+                    ],
+                    [
+                      "21-22G",
+                      "Small joints or small thin-fluid collections; less effective for thick material."
+                    ],
+                    [
+                      "23-25G",
+                      "Selected tiny joints/small superficial thin-fluid targets; 25G may be used for finger joints. Not a default for large effusions or pus."
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map the collection:"
+                      },
+                      " scan the target and measure depth. Use Doppler to identify vessels along the full trajectory; avoid nerves, tendons, cartilage, and infected skin over a joint entry."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep and anesthetize:"
+                      },
+                      " Remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Raise a lidocaine 1% (10 mg/mL) skin wheal, then anesthetize the deeper tract under ultrasound. Keep anesthetic out of the diagnostic fluid sample."
+                    ],
+                    [
+                      {
+                        "strong": "3. Choose the needle:"
+                      },
+                      " use the chart for fluid thickness and target size. A larger bore helps viscous fluid but does not reliably drain a multiloculated abscess. A Yueh permits aspiration through a flexible catheter once its sharp needle is removed."
+                    ],
+                    [
+                      {
+                        "strong": "4. Enter the fluid:"
+                      },
+                      " advance through the skin wheal under ultrasound, keeping the needle tip visible. Confirm the tip in the pocket before aspirating. If using a styleted needle, remove the stylet; for a Yueh, advance the catheter into fluid and remove its needle."
+                    ],
+                    [
+                      {
+                        "strong": "5. Aspirate with control:"
+                      },
+                      " brace the needle/catheter hand on the patient and use the other hand for gentle syringe suction. An assistant can hold the probe or exchange syringes; do not leave the sharp needle unsupported."
+                    ],
+                    [
+                      {
+                        "strong": "6. Troubleshoot poor return:"
+                      },
+                      " stop suction, stabilize the needle, and re-image. Check for tip against the wall/synovium, blockage, or thick fluid; make small tip adjustments within visible fluid. Do not blindly sweep or puncture septa. Consider a larger bore or catheter drainage with the attending if aspiration remains inadequate."
+                    ],
+                    [
+                      {
+                        "strong": "7. Send specimens:"
+                      },
+                      " joint fluid: cell count/differential, Gram stain/culture, and crystals as ordered. Soft-tissue fluid: cultures or other requested studies. Do not put culture fluid in formalin; limited volume: prioritize with the lab/clinical team."
+                    ],
+                    [
+                      {
+                        "strong": "8. Finish:"
+                      },
+                      " remove the needle, hold pressure, and save a post-procedure ultrasound image. Use a bandage for a small, dry entry site; a larger dressing if oozing. Suspected septic joint: communicate results/appearance promptly; aspiration alone does not replace definitive source-control planning."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "AIUM: ultrasound-guided procedures and joint aspiration",
+                          "href": "https://www.aium.org/docs/default-source/resources/guidelines/usguidedprocedures.pdf"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "MSD Manual: knee arthrocentesis",
+                          "href": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/how-to-do-arthrocentesis/how-to-do-knee-arthrocentesis"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Merck Manual: finger-joint arthrocentesis",
+                          "href": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/how-to-do-arthrocentesis/how-to-do-metacarpophalangeal-and-interphalangeal-joint-arthrocentesis"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook: Yueh catheter specifications",
+                          "href": "https://www.cookmedical.eu/products/36d98808-674c-49d7-90c4-5a5fdf2de153/"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pitfalls-and-safety",
+          "title": "Pitfalls and safety",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                [
+                  {
+                    "strong": "Dry tap:"
+                  },
+                  " reassess tip position and fluid viscosity; do not repeatedly sweep blindly."
+                ],
+                [
+                  {
+                    "strong": "Possible infection:"
+                  },
+                  " obtain samples before antibiotics when feasible, but do not delay urgent treatment in an unstable patient."
+                ],
+                [
+                  {
+                    "strong": "Bloody return or sharp pain:"
+                  },
+                  " stop and reassess needle position and nearby structures."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "kind": "post",
+      "title": "Post-procedure",
+      "blocks": [
+        {
+          "type": "checklist",
+          "title": "Routine orders",
+          "items": [
+            "Diet - Outpatient: order regular diet. Inpatient: notify primary team diet is okay.",
+            "Vital signs per routine.",
+            "Tylenol 650 mg PRN."
+          ]
+        }
+      ]
+    }
+  ]
+}

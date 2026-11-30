@@ -206,18 +206,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " available studies for port location, catheter course, and suspected fracture; routine new imaging is not required."
@@ -233,12 +221,6 @@
                     "strong": "Determine whether catheter-tip culture is needed"
                   },
                   "."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -329,36 +311,170 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Assess the pocket"
+                      },
+                      " for infection or erosion and confirm the device and reason for removal."
+                    ],
+                    [
+                      {
+                        "strong": "2. Prep, anesthetize, and reopen"
+                      },
+                      " the pocket; release fixation sutures and free the reservoir with controlled dissection."
+                    ],
+                    [
+                      {
+                        "strong": "3. Withdraw the system gently"
+                      },
+                      " maintaining control of the catheter; use positioning and breathing precautions per local central-line removal protocol."
+                    ],
+                    [
+                      {
+                        "strong": "4. Inspect and manage the wound"
+                      },
+                      " confirm the entire catheter is intact and obtain hemostasis. Close a clean pocket; if removed for infection, leave the site open for drainage and arrange wound care."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Assess the pocket"
-                  },
-                  " for infection or erosion and confirm the device and reason for removal."
-                ],
-                [
-                  {
-                    "strong": "2. Prep, anesthetize, and reopen"
-                  },
-                  " the pocket; release fixation sutures and free the reservoir with controlled dissection."
-                ],
-                [
-                  {
-                    "strong": "3. Withdraw the system gently"
-                  },
-                  " maintaining control of the catheter; use positioning and breathing precautions per local central-line removal protocol."
-                ],
-                [
-                  {
-                    "strong": "4. Inspect and manage the wound"
-                  },
-                  " confirm the entire catheter is intact, obtain hemostasis, and close a clean pocket; infected pockets need a tailored culture and wound-care plan."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Sterile supplies: gloves, gown, skin prep, drapes, gauze, dressing.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); syringe and injection needle; 27-30G skin-infiltration needle.",
+                    "Scalpel: #10 blade.",
+                    "Dissection: forceps, Kelly/hemostat, scissors.",
+                    "Suturing: needle driver.",
+                    "Deep dermal suture: absorbable Vicryl, 2-0 option.",
+                    "Skin closure: absorbable subcuticular suture, 4-0 option; or skin glue.",
+                    "Specimen container: if culturing."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Port removal"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Prep and drape:"
+                      },
+                      " Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves and gown; expose the prior incision and port pocket."
+                    ],
+                    [
+                      {
+                        "strong": "2. Anesthetize:"
+                      },
+                      " start at one end of the scar and infiltrate along it superficially and deeply. Fan toward and around the pocket; track total lidocaine 1% (10 mg/mL) dose and test before incision."
+                    ],
+                    [
+                      {
+                        "strong": "3. Open the scar:"
+                      },
+                      " use a #10 blade for a controlled skin incision over the old scar. Deepen under direct vision until the reservoir/capsule is visible; avoid cutting the catheter. Open only enough to deliver the port."
+                    ],
+                    [
+                      {
+                        "strong": "4. Free the port:"
+                      },
+                      " bluntly dissect above and along both sides. Release the capsule and any anchoring sutures under direct vision before applying traction."
+                    ],
+                    [
+                      {
+                        "strong": "5. Expose the connection:"
+                      },
+                      " grasp the reservoir securely and gently elevate/rotate it toward you to expose the catheter connection. Avoid levering against resistance or clamping the catheter tubing."
+                    ],
+                    [
+                      {
+                        "strong": "6. Withdraw the catheter:"
+                      },
+                      " gently free the catheter from surrounding tissue and withdraw with slow, controlled traction while keeping the port attached. Coordinate breath hold/ventilation as appropriate and compress the venous tract. If tethered, stop; do not force, cut, or detach it."
+                    ],
+                    [
+                      {
+                        "strong": "7. Remove and inspect:"
+                      },
+                      " deliver the reservoir after catheter extraction. Verify the port, connection, catheter, and tip are intact; suspected missing fragments require imaging and attending assessment."
+                    ],
+                    [
+                      {
+                        "strong": "8. Obtain hemostasis:"
+                      },
+                      " apply pressure to the pocket and venous entry tract. Pause and reassess anesthesia for pain; do not continue through inadequate analgesia. Inspect for ongoing bleeding."
+                    ],
+                    [
+                      {
+                        "strong": "9. Close the deep layer:"
+                      },
+                      " clean pocket: use buried interrupted absorbable sutures, commonly 2-0 Vicryl. If removed for infection, do not close the pocket; the attending may use 1-2 loose deep absorbable sutures for partial approximation only, preserving open drainage."
+                    ],
+                    [
+                      {
+                        "strong": "10. Close the skin:"
+                      },
+                      " clean pocket only: running 4-0 absorbable subcuticular suture or skin glue. If removed for infection, do NOT close or glue the skin; leave open for drainage and wound care."
+                    ],
+                    [
+                      {
+                        "strong": "11. Finish:"
+                      },
+                      " confirm hemostasis, apply a dressing, and give wound-care and return precautions for bleeding, swelling, redness, drainage, or fever. Send cultures only as indicated."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "NHS: Port-a-Cath removal",
+                          "href": "https://www.ashfordstpeters.nhs.uk/leaflets/3806-interventional-radiology-leaflet-port-a-cath-access-port-removal"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "SaRePo: stepwise implanted-port removal",
+                          "href": "https://journals.sagepub.com/doi/10.1177/11297298251333863"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]
@@ -396,7 +512,7 @@
                       {
                         "strong": "Pocket infection:"
                       },
-                      " do not routinely close over purulence; arrange drainage, wound care, and antimicrobial management."
+                      " do NOT primarily close an infected removal site. Leave open for drainage; optional 1-2 loose deep absorbable sutures only if drainage remains unobstructed. Arrange cultures, wound care, and antibiotics."
                     ]
                   ]
                 },

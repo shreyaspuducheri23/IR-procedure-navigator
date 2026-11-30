@@ -181,18 +181,6 @@
                 ],
                 [
                   {
-                    "strong": "Verify labs:"
-                  },
-                  " See the Labs tab."
-                ],
-                [
-                  {
-                    "strong": "Review anticoagulation:"
-                  },
-                  " confirm the procedure-specific hold/continue plan; see the Anticoagulation tab."
-                ],
-                [
-                  {
                     "strong": "Review imaging:"
                   },
                   " ultrasound fluid pocket, diaphragm position, and adjacent lung/abdominal organs."
@@ -202,12 +190,6 @@
                     "strong": "Check what lab studies primary team requested"
                   },
                   ": cell count with differential, cultures, cytology, LDH, glucose, pH, etc."
-                ],
-                [
-                  {
-                    "strong": "Confirm sedation plan:"
-                  },
-                  " review the planned method, ability to lie flat/tolerate procedural positioning, and NPO status if sedation/anesthesia is planned."
                 ],
                 [
                   {
@@ -325,54 +307,177 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Thoracentesis"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Thoracentesis"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Confirm the plan:"
+                      },
+                      " side, diagnostic versus therapeutic goal, specimen studies, and intended drainage volume."
+                    ],
+                    [
+                      {
+                        "strong": "2. Map the pocket:"
+                      },
+                      " scan in the procedure position and mark fluid depth, lung, diaphragm, and adjacent organs."
+                    ],
+                    [
+                      {
+                        "strong": "3. Choose the tract:"
+                      },
+                      " typical landmarks are the 6th-8th intercostal spaces at the midaxillary line (supine) or posterior midscapular line (seated). Ultrasound determines the safe site above the diaphragm; use Doppler as needed and enter over the superior rib margin."
+                    ],
+                    [
+                      {
+                        "strong": "4. Prep and anesthetize:"
+                      },
+                      " extend local anesthesia to the parietal pleura and confirm fluid return."
+                    ],
+                    [
+                      {
+                        "strong": "5. Place the catheter:"
+                      },
+                      " advance into the pleural space without forcing it and collect diagnostic samples first."
+                    ],
+                    [
+                      {
+                        "strong": "6. Drain slowly:"
+                      },
+                      " use manual aspiration or gravity rather than vacuum bottles or wall suction."
+                    ],
+                    [
+                      {
+                        "strong": "7. Stop for symptoms:"
+                      },
+                      " end drainage for chest tightness, pain, persistent cough, or worsening breathlessness; document volume and appearance."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Confirm the plan:"
-                  },
-                  " side, diagnostic versus therapeutic goal, specimen studies, and intended drainage volume."
-                ],
-                [
-                  {
-                    "strong": "2. Map the pocket:"
-                  },
-                  " scan in the procedure position and mark fluid depth, lung, diaphragm, and adjacent organs."
-                ],
-                [
-                  {
-                    "strong": "3. Choose the tract:"
-                  },
-                  " typical landmarks are the 6th-8th intercostal spaces at the midaxillary line (supine) or posterior midscapular line (seated). Ultrasound determines the safe site above the diaphragm; use Doppler as needed and enter over the superior rib margin."
-                ],
-                [
-                  {
-                    "strong": "4. Prep and anesthetize:"
-                  },
-                  " extend local anesthesia to the parietal pleura and confirm fluid return."
-                ],
-                [
-                  {
-                    "strong": "5. Place the catheter:"
-                  },
-                  " advance into the pleural space without forcing it and collect diagnostic samples first."
-                ],
-                [
-                  {
-                    "strong": "6. Drain slowly:"
-                  },
-                  " use manual aspiration or gravity rather than vacuum bottles or wall suction."
-                ],
-                [
-                  {
-                    "strong": "7. Stop for symptoms:"
-                  },
-                  " end drainage for chest tightness, pain, persistent cough, or worsening breathlessness; document volume and appearance."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Ultrasound: curvilinear probe for fluid/diaphragm; linear probe with Doppler for chest-wall vessels; sterile cover/gel.",
+                    "Drainage: Yueh 5 Fr over 19G needle, 7/10 cm; alternatives One-Step 5 Fr over 19G or Thora-Para 5 Fr/19G or 8 Fr/18G.",
+                    "Local anesthetic: lidocaine 1% (10 mg/mL); 10 mL syringe, 27-30G skin needle, longer 22G pleural-infiltration needle.",
+                    "Collection: 50-60 mL syringe, three-way stopcock, extension tubing, gravity bag; specimen tubes/cup and culture bottles.",
+                    "Pleural pH when requested: blood-gas syringe; avoid air and lidocaine contamination.",
+                    "Sterile supplies: chlorhexidine-alcohol prep, gloves, drapes, gauze, dressing; #11 blade if needed.",
+                    "Monitoring: pulse oximetry; oxygen and pneumothorax rescue equipment available."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Ultrasound-guided thoracentesis"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Position and scan:"
+                      },
+                      " confirm side and diagnostic versus therapeutic intent. Seat upright leaning forward, or use a supported lateral/supine position if needed. Scan in the exact procedure position; identify fluid, mobile lung, diaphragm, liver/spleen, and chest-wall thickness before marking."
+                    ],
+                    [
+                      {
+                        "strong": "2. Choose a dynamic window:"
+                      },
+                      " observe a full respiratory cycle. Select enough fluid depth that neither lung nor diaphragm enters the planned needle path; do not choose a site by intercostal number alone. Avoid a very posterior/paraspinal puncture. Use Doppler for visible intercostal vessels and enter above the rib; the superior margin is not a guarantee of vessel clearance."
+                    ],
+                    [
+                      {
+                        "strong": "3. Prep and anesthetize:"
+                      },
+                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel. Raise a lidocaine 1% (10 mg/mL) skin wheal, then infiltrate the chest-wall tract and parietal pleura under ultrasound. Aspirate gently to confirm fluid and note the entry depth; track the total anesthetic dose."
+                    ],
+                    [
+                      {
+                        "strong": "4. Place the catheter:"
+                      },
+                      " use the selected catheter-over-needle system through the anesthetized tract, with a tiny #11 nick if needed. Visualize the tip in fluid and confirm return before threading the catheter. Stabilize the needle while advancing only the catheter; do not advance the sharp needle toward lung or reinsert it into an indwelling catheter."
+                    ],
+                    [
+                      {
+                        "strong": "5. Close and sample:"
+                      },
+                      " withdraw the needle while stabilizing the catheter, then connect the closed tubing/stopcock. Collect requested specimens before bulk drainage. Keep pH samples free of air and lidocaine and send promptly; inoculate culture bottles when requested. Pair serum protein/LDH with pleural studies when needed for classification."
+                    ],
+                    [
+                      {
+                        "strong": "6. Drain slowly:"
+                      },
+                      " use manual aspiration or gravity, not vacuum bottles or wall suction. Keep the system closed. Generally limit a single session to 1.5 L unless an expert-directed plan specifies otherwise. Stop sooner for chest tightness/pain, persistent cough, worsening breathlessness, hypoxemia, or instability; symptoms override the volume target."
+                    ],
+                    [
+                      {
+                        "strong": "7. Reassess poor flow:"
+                      },
+                      " check tubing, stopcock, catheter kinking, and the residual pocket with ultrasound. Do not apply stronger suction or blindly advance after the lung re-expands. Drainage failure can reflect tip contact with pleura, loculation, or catheter displacement."
+                    ],
+                    [
+                      {
+                        "strong": "8. Finish and assess:"
+                      },
+                      " remove the catheter, dress the site, record volume/appearance, and save post-procedure ultrasound images. Recheck breathing and oxygenation; follow the existing conditional CXR order. New pain, dyspnea, hypoxemia, or instability requires prompt imaging/assessment for pneumothorax, bleeding, or re-expansion pulmonary edema."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "References"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "BTS clinical statement on pleural procedures",
+                          "href": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Cook Yueh specifications",
+                          "href": "https://www.cookmedical.eu/products/36d98808-674c-49d7-90c4-5a5fdf2de153/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "BD Thora-Para specifications",
+                          "href": "https://www.bd.com/content/dam/bd-assets/na/peripheral-intervention/web-assets/us/documents/acute-drainage-spec-sheet.pdf"
+                        }
+                      }
+                    ]
+                  ]
+                }
               ]
             }
           ]
