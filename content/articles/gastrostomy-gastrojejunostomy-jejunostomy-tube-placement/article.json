@@ -164,6 +164,7 @@
                 "PIV placement.",
                 "Glucose POC.",
                 "Barium sulfate 60% (w/v) oral suspension, 355 mL.",
+                "Do NOT give barium when the indication for tube placement is recurrent aspiration.",
                 "Nursing order: administer the entire bottle via NG/OG/DHT at 2330 the night before the scheduled procedure.",
                 "NG tube in place if inpatient.",
                 "Ancef 2 g if <120 kg, 3 g if >120 kg.",
@@ -445,7 +446,7 @@
                       {
                         "strong": "1. Map the window:"
                       },
-                      " review CT for stomach, transverse colon, left liver, ascites, and prior surgery. Confirm the ordered night-before barium was given; by procedure time it should outline colon, not serve as gastric distention. On scout, identify the colon before choosing a puncture site. No safe window means no blind puncture."
+                      " review CT for stomach, transverse colon, left liver, ascites, and prior surgery. Do NOT give barium for recurrent aspiration. Otherwise, confirm the ordered night-before barium was given; by procedure time it should outline colon, not serve as gastric distention. On scout, identify the colon before choosing a puncture site. No safe window means no blind puncture."
                     ],
                     [
                       {

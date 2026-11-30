@@ -16,6 +16,7 @@ export function ProcedureDocumentation() {
     <Link to="/faq">General FAQ</Link>
     <h1 className={styles.guideTitle}>Documentation following Procedure</h1>
     <h2 className={guide.sectionTitle}>Every procedure</h2>
+    <p>To access the post-procedure tabs, open the patient's chart from <strong>Snapboard</strong>.</p>
     <ol className={styles.steps}>
       <li><h2>Postprocedure note</h2>
         <p>Select <strong>Postprocedure Note</strong> and complete the procedure note.</p>
