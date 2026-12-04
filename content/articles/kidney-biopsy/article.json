@@ -133,7 +133,8 @@
               "items": [
                 "INR < 1.5-1.8.",
                 "Platelets >50,000/µL.",
-                "Hgb > 9 g/dL."
+                "Hemoglobin > 9 g/dL (local threshold).",
+                "BUN < 50 mg/dL (local target)."
               ]
             }
           ]

@@ -186,9 +186,15 @@
               "items": [
                 [
                   {
-                    "strong": "Preferred:"
+                    "strong": "G/GJ tube exchange:"
                   },
-                  " local anesthesia only."
+                  " Lidocaine jelly at the stoma; add local infiltration if needed. Consider moderate sedation if upsizing."
+                ],
+                [
+                  {
+                    "strong": "Direct J-tube exchange:"
+                  },
+                  " Local anesthesia only."
                 ]
               ]
             }
@@ -436,7 +442,7 @@
                     "Imaging: fluoroscopy, water-soluble contrast, tubing/adapters, syringes; water flushes.",
                     "Balloon: empty syringe for deflation; sterile/distilled water and labeled-volume syringe for inflation.",
                     "Other: water-soluble lubricant, tube-specific introducer/stiffener, stoma measuring device, gauze and dressing.",
-                    "Prep: chlorhexidine-alcohol, sterile gloves/drapes; lidocaine 1% (10 mg/mL) with 27-30G skin needle if needed."
+                    "Prep: chlorhexidine-alcohol, sterile gloves/drapes; lidocaine jelly for G/GJ tube exchange; lidocaine 1% (10 mg/mL) with 27-30G skin needle if needed."
                   ]
                 },
                 {

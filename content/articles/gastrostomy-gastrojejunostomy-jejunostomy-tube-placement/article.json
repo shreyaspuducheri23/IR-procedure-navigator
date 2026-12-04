@@ -231,6 +231,24 @@
                 ],
                 [
                   {
+                    "strong": "Antibiotics:"
+                  },
+                  " Confirm pre-procedure cefazolin (Ancef) was given. Keflex is listed after pull-type placement only."
+                ],
+                [
+                  {
+                    "strong": "NG/OG/DHT:"
+                  },
+                  " Confirm whether one is already in place."
+                ],
+                [
+                  {
+                    "strong": "Moderate sedation listed:"
+                  },
+                  " Do not assume it is appropriate. Confirm the plan with the IR attending; see Sedation."
+                ],
+                [
+                  {
                     "strong": "Assess the planned abdominal skin site"
                   },
                   " for active infection or overlying medical devices, such as leads or pacers."
@@ -428,9 +446,10 @@
                     "Gastropexy: T-fastener kit (pexy clips), commonly 3 anchors; central access needle, often 18G.",
                     "Wire: 0.035-inch stiff working wire with atraumatic tip; matched kit wire.",
                     "G-tube: commonly 16-18 Fr balloon-retained push-type tube; telescoping dilator and compatible peel-away sheath.",
+                    "Balloon-assisted G-tube option: compatible over-the-wire PTA balloon and inflation device; 10 mm for an 18 Fr tube in the local setup.",
                     "GJ: commonly 16-18 Fr tube; 4-5 Fr angled Kumpe catheter, 0.035-inch angled Glidewire, exchange-length support wire.",
                     "Local anesthetic: lidocaine 1% (10 mg/mL); 27-30G skin needle, longer deep-infiltration needle.",
-                    "Glucagon: 0.5 mg IV for gastric relaxation when appropriate; check contraindications.",
+                    "Glucagon: 1 mg IV in the local setup when appropriate.",
                     "Other: #11 blade, contrast, saline, sterile water for balloon, syringes, stopcock, drainage bag, dressing.",
                     "Sterile supplies: chlorhexidine-alcohol prep, gloves, gown, drapes, gauze."
                   ]
@@ -456,15 +475,15 @@
                     ],
                     [
                       {
-                        "strong": "3. Prep and anesthetize:"
+                        "strong": "3. Mark margins and distend the stomach:"
                       },
-                      " remove ultrasound gel. Apply chlorhexidine-alcohol skin prep, let dry completely, and place sterile drapes. Use sterile gloves, a sterile probe cover, and sterile gel; wear a sterile gown. Infiltrate lidocaine 1% (10 mg/mL) at the anchor sites and planned tube tract."
+                      " Map the liver edge with US and mark xiphoid/costal margins. If appropriate, give glucagon 1 mg IV and wait ~1 minute. Start with 500 mL air via gastric catheter; titrate to apposition under fluoro. Avoid glucagon with pheochromocytoma or insulinoma; check glucose in diabetes."
                     ],
                     [
                       {
-                        "strong": "4. Distend the stomach:"
+                        "strong": "4. Mark, prep, and anesthetize:"
                       },
-                      " insufflate air through the gastric tube until the anterior stomach is opposed to the abdominal wall. Glucagon 0.5 mg IV can reduce gastric motility and help maintain distention; it does not replace insufflation. Avoid with pheochromocytoma or insulinoma; check glucose in diabetes. Reassess the window after distention and replenish air as it escapes."
+                      " Exclude colon, liver, and epigastric vessels. Mark the entry and three anchor dots in a triangle. Prep and drape. Infiltrate lidocaine 1% (10 mg/mL) across the entry and anchor sites. At one anchor, advance the anesthetic needle under fluoro to free air return, then withdraw to the gastric wall before injecting."
                     ]
                   ]
                 },
@@ -475,31 +494,37 @@
                       {
                         "strong": "5. Place gastropexy anchors:"
                       },
-                      " select anterior gastric body away from the costal margin and epigastric vessels, with colon/liver excluded by fluoroscopy and ultrasound. For GJ, choose an antral-directed tract that facilitates pyloric passage. Place commonly three T-fasteners around the central entry site. Confirm gastric entry by air aspiration/contrast before deploying each anchor; appose gently without skin blanching. Confirm secure apposition before dilation."
+                      " Under fluoro, enter the tented gastric wall with one controlled push. Confirm free air return and contrast outlining gastric folds. SAF-T-PEXY: bend the blue tab down, press the inner hub until it clicks, then gently tension the suture as you withdraw the needle. Slide the lock to skin and snap shut without blanching."
                     ],
                     [
                       {
                         "strong": "6. Enter centrally:"
                       },
-                      " puncture between the anchors with the kit needle, commonly 18G. Confirm air aspiration and intragastric contrast, then advance the 0.035-inch wire and form a broad loop in the stomach. Keep the wire intraluminal; a tangential needle can dissect the wall despite apparent air return."
+                      " Make a horizontal nick (~1 cm for the local balloon technique). Under fluoro, pass an 18G needle between anchors toward the pylorus if the window permits. Confirm air return and intragastric contrast; coil the 0.035-inch wire in the stomach."
                     ],
                     [
                       {
-                        "strong": "7. Dilate the tract:"
+                        "strong": "7A. Serial dilation:"
                       },
-                      " make a small #11 nick and dilate over the retained wire with the matched introducer system. Keep the stomach apposed and watch for wire displacement. Tube diameter is not sheath/dilator diameter: for the Avanos introducer example, 16 Fr tube requires 20 Fr dilation and 18 Fr tube requires 22 Fr dilation."
+                      " Under fluoro, pass the lubricated dilator over the wire until its tip is just inside the stomach, clear of the opposite wall. Hold it steady while advancing each sleeve. Confirm the peel-away tip is intragastric. Avanos: 16 Fr tube -> 20 Fr; 18 Fr tube -> 22 Fr."
+                    ],
+                    [
+                      {
+                        "strong": "7B. Balloon-assisted dilation:"
+                      },
+                      " Preload the compatible PTA balloon through the feeding lumen, fully past the tube tip. Advance the assembly over the wire; span the tract under fluoro. Local setup: 10 mm balloon for an 18 Fr tube. Inflate within rated pressure until the waist effaces (~30 seconds); advance tube and balloon together during deflation. Do not force."
                     ],
                     [
                       {
                         "strong": "8. Place the G-tube:"
                       },
-                      " test the retention balloon before insertion. Advance the tube through the peel-away over the wire; confirm the balloon segment is entirely intragastric before inflating with the device-labeled sterile-water volume. Peel the sheath, gently seat the balloon against the gastric wall, and leave the external bolster snug without compressing skin."
+                      " Test the retention balloon before insertion. Serial: pass the tube through the peel-away; remove the sheath. Balloon-assisted: fully deflate the PTA balloon and withdraw it slowly over the wire. Confirm the retention segment is intragastric, fill with labeled sterile-water volume, then gently pull back to seat and snug the bolster."
                     ],
                     [
                       {
                         "strong": "9. Confirm and finish:"
                       },
-                      " remove wire/introducer and inject water-soluble contrast through the feeding lumen. Save gastric filling without extravasation; confirm the balloon is not in the tract or pylorus. Connect the ordered drainage setup. Document tube size, balloon volume, external length, feeding clearance, and the device-specific anchor-release plan. Gastropexy anchors are not next-day vascular retention sutures."
+                      " Remove the wire. Confirm gastric filling without leak on water-soluble contrast; save images. Connect ordered drainage. Document size, balloon volume, external length, feeding clearance, and anchor-release plan."
                     ]
                   ]
                 },
@@ -543,6 +568,14 @@
                 {
                   "type": "list",
                   "items": [
+                    [
+                      {
+                        "link": {
+                          "text": "Balloon-assisted gastrostomy: through-tube technique",
+                          "href": "https://link.springer.com/article/10.1007/s00261-025-04962-4"
+                        }
+                      }
+                    ],
                     [
                       {
                         "link": {

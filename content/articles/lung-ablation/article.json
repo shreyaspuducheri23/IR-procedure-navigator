@@ -139,9 +139,15 @@
               "items": [
                 [
                   {
-                    "strong": "Preferred:"
+                    "strong": "Microwave ablation:"
                   },
-                  " General anesthesia; coordinate ventilation and breath holds with anesthesia."
+                  " General anesthesia (local practice)."
+                ],
+                [
+                  {
+                    "strong": "If controlled ventilation or breath holds are needed:"
+                  },
+                  " General anesthesia."
                 ]
               ]
             }

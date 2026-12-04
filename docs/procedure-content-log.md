@@ -6,6 +6,8 @@ Internal working log; not displayed on the website. Update after any detailed-st
 
 ## Authored Detailed Steps
 
+- Lower Extremity Venography with Possible Intervention: tools and seven detailed steps for selective declot, catheter-directed tPA, venoplasty, IVUS-guided stenting, and completion. Added local 48-hour ACE wrap after declot/reconstruction. No new images.
+
 - TIPS Creation: tools, ICE-versus-IVUS table and seventeen phased detailed steps; portal targeting, calibrated stent sizing, deployment, direct pressures and indication-specific endpoints. Corrected erroneous Quick-step pressure targets; pre/post orders and images unchanged. Device safety section and associated recall reference removed at user request.
 
 - Thoracentesis: tools and eight detailed ultrasound-guided steps; dynamic diaphragm/lung window, pleural anesthesia, closed-system sampling, controlled drainage and symptom stop criteria. Quick steps and conditional CXR/orders retained; no new images.
@@ -19,7 +21,7 @@ Internal working log; not displayed on the website. Update after any detailed-st
 - G/GJ Tube Placement: push-type tools, nine G-tube steps and four GJ extension steps; barium colon mapping, insufflation/glucagon, gastropexy, matched dilation, and separate lumen confirmation. Quick steps/orders retained; no new images. Direct jejunostomy not covered by these transgastric steps.
 - Biliary Drain Placement: fresh access tools, right/left route comparison, ten detailed steps, and supplied internal-external side-hole diagram. Quick steps/orders and separate exchange guide unchanged.
 - Cholecystostomy Tube Exchange/Removal: exchange-specific tools and eight detailed steps added; plastic cannula tee-off and 2-0 Prolene Roman-sandal 4/4/4/7 securement. Quick steps, removal instructions, and orders retained. No new images.
-- Fistulogram: `content/articles/fistulogram/article.json`; user-supplied tools, eight detailed steps, wire-selection and illustrative balloon-sizing tables. Quick steps retained. Two supplied diagrams added inline; balloon withdrawal over retained wire followed by injury-check venography clarified.
+- Fistulogram: `content/articles/fistulogram/article.json`; user-supplied tools, eight core detailed steps with added declot and stent-graft branches, wire-selection and illustrative balloon-sizing tables. Includes catheter-confirmed crossing, support-wire exchange, attending-directed tPA increments, clot removal/maceration, selected drug-coated balloons and stent deployment checks. Quick steps retained. Two supplied diagrams added inline; balloon withdrawal over retained wire followed by injury-check venography clarified.
 - Adrenal Vein Sampling: `content/articles/adrenal-vein-sampling/article.json`.
 - Arteriogram with Possible Embolization: `content/articles/arteriogram/article.json`; Tools and sizes added above detailed steps.
 - Cholecystostomy Tube Placement: `content/articles/cholecystostomy-tube-placement-exchange/article.json`.

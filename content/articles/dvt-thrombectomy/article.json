@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "dvt-thrombectomy",
-  "title": "DVT Thrombectomy",
+  "title": "Lower Extremity Venography with Possible Intervention",
   "category": "vascular-intervention",
   "status": "complete",
   "bleedRisk": "high",
@@ -16,7 +16,7 @@
     "inari",
     "clottriever"
   ],
-  "summary": "Mechanical clot removal for selected symptomatic iliofemoral or iliocaval DVT.",
+  "summary": "Lower extremity venography, with selective thrombectomy, catheter-directed thrombolysis, venoplasty, or venous stenting.",
   "lastReviewed": null,
   "provenance": [],
   "reviewNotes": [],
@@ -239,7 +239,7 @@
             {
               "type": "list",
               "items": [
-                "DVT thrombectomy, with possible venoplasty/stenting as indicated."
+                "Lower extremity venography with possible intervention: thrombectomy, catheter-directed thrombolysis, venoplasty, or stent placement."
               ]
             },
             {
@@ -366,48 +366,129 @@
           "title": "Procedural steps",
           "blocks": [
             {
-              "type": "heading",
-              "text": "Basic steps"
+              "type": "callout",
+              "variant": "note",
+              "title": "Quick steps",
+              "collapsible": true,
+              "defaultOpen": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Basic steps"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Plan the route:"
+                      },
+                      " review clot extent and outflow; choose access and confirm anticoagulation."
+                    ],
+                    [
+                      {
+                        "strong": "2. Obtain venous access:"
+                      },
+                      " use ultrasound and place the initial sheath; document baseline venography."
+                    ],
+                    [
+                      {
+                        "strong": "3. Cross the thrombus:"
+                      },
+                      " advance wire/catheter gently and confirm intraluminal position in patent central outflow."
+                    ],
+                    [
+                      {
+                        "strong": "4. Define the treatment segment:"
+                      },
+                      " use venography, with IVUS when needed, to assess clot, narrowing, and device route."
+                    ],
+                    [
+                      {
+                        "strong": "5. Perform thrombectomy:"
+                      },
+                      " establish compatible sheath/wire access and use the selected Penumbra or Inari system per device instructions and attending guidance."
+                    ],
+                    [
+                      {
+                        "strong": "6. Reassess and finish:"
+                      },
+                      " confirm inflow/outflow and residual clot; treat significant residual obstruction as indicated, then obtain hemostasis and confirm the anticoagulation plan."
+                    ]
+                  ]
+                }
+              ]
             },
             {
-              "type": "list",
-              "items": [
-                [
-                  {
-                    "strong": "1. Plan the route:"
-                  },
-                  " review clot extent and outflow; choose access and confirm anticoagulation."
-                ],
-                [
-                  {
-                    "strong": "2. Obtain venous access:"
-                  },
-                  " use ultrasound and place the initial sheath; document baseline venography."
-                ],
-                [
-                  {
-                    "strong": "3. Cross the thrombus:"
-                  },
-                  " advance wire/catheter gently and confirm intraluminal position in patent central outflow."
-                ],
-                [
-                  {
-                    "strong": "4. Define the treatment segment:"
-                  },
-                  " use venography, with IVUS when needed, to assess clot, narrowing, and device route."
-                ],
-                [
-                  {
-                    "strong": "5. Perform thrombectomy:"
-                  },
-                  " establish compatible sheath/wire access and use the selected Penumbra or Inari system per device instructions and attending guidance."
-                ],
-                [
-                  {
-                    "strong": "6. Reassess and finish:"
-                  },
-                  " confirm inflow/outflow and residual clot; treat significant residual obstruction as indicated, then obtain hemostasis and confirm the anticoagulation plan."
-                ]
+              "type": "callout",
+              "variant": "note",
+              "title": "Detailed steps",
+              "collapsible": true,
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Tools and sizes"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Access: US, lidocaine 1% (10 mg/mL), 21G/0.018-inch micropuncture set, 5-6 Fr initial sheath.",
+                    "Crossing: 4-5 Fr Kumpe or Multipurpose catheter, 0.035-inch angled Glidewire, exchange-length 0.035-inch support wire if compatible.",
+                    "Treatment: Indigo aspiration or ClotTriever extraction system with matched sheath; multisidehole infusion catheter if using tPA; IVUS, PTA balloons, dedicated venous stent.",
+                    "Aftercare: access closure supplies, dressing, ACE wrap."
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Access, treatment, and completion"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "1. Map clot and choose access:"
+                      },
+                      " Review duplex/CTV for thrombus extent, patent inflow, iliocaval outflow, and prior stents/filter. For symptomatic iliofemoral clot, use an ultrasound-visible popliteal or other patent segment with room for the working sheath; add IJ access if needed for central work. Confirm anticoagulation and whether lysis is an option."
+                    ],
+                    [
+                      {
+                        "strong": "2. Run baseline venography:"
+                      },
+                      " Use ultrasound-guided access. Record inflow, clot extent, collaterals, and central runoff. Cross with a 0.035-inch angled Glidewire and 4-5 Fr angled catheter. Pass the catheter beyond the obstruction and confirm true lumen with contrast before exchanging to a compatible support wire."
+                    ],
+                    [
+                      {
+                        "strong": "3. Declot when indicated:"
+                      },
+                      " Upsize over the wire for the selected device. Use aspiration (e.g., Indigo) or mechanical extraction (e.g., ClotTriever) per device instructions. Work through the target segments under fluoro; maintain wire access. Track aspiration blood loss. Repeat venography to check residual clot and restored inflow/outflow."
+                    ],
+                    [
+                      {
+                        "strong": "4. Add catheter-directed tPA selectively:"
+                      },
+                      " For selected acute iliofemoral clot with acceptable bleeding risk, position a multisidehole catheter across the residual clot. Use the dedicated lysis order set for alteplase and concurrent heparin; do not default to the full-dose VTE heparin nomogram during lysis. Secure and label lines; arrange monitored care, bleeding/neuro checks, and a scheduled lysis-check venogram. Stop lysis and escalate for significant bleeding or new neurologic symptoms."
+                    ],
+                    [
+                      {
+                        "strong": "5. Venoplasty for fixed narrowing:"
+                      },
+                      " After clot clearance, use venography and IVUS to distinguish residual thrombus from fixed stenosis, compression, or chronic scar. Size the balloon to an adjacent healthy segment and treat over the support wire. Deflate fully and reimage for recoil, persistent obstruction, or extravasation."
+                    ],
+                    [
+                      {
+                        "strong": "6. Stent persistent iliocaval obstruction:"
+                      },
+                      " For significant fixed obstruction with adequate inflow, use IVUS to measure reference diameter and mark healthy landing zones. Cover the lesion end to end with a dedicated venous stent sized to its IFU. Check the iliocaval confluence before release to avoid jailing contralateral outflow. Post-dilate to the intended diameter; verify expansion and apposition on IVUS."
+                    ],
+                    [
+                      {
+                        "strong": "7. Verify and hand off:"
+                      },
+                      " Save completion venography showing inline flow, patent inflow/outflow, and no extravasation. Obtain access hemostasis. Hand off therapeutic anticoagulation, access checks, and ACE wrap after declot/reconstruction (see Access care)."
+                    ]
+                  ]
+                }
               ]
             }
           ]
@@ -519,7 +600,13 @@
             ],
             "If a suture device (e.g., woggle) is placed, remove on PPD1.",
             "Monitor access-site color, bleeding, and swelling.",
-            "Neurovascular checks per unit routine."
+            "Neurovascular checks per unit routine.",
+            [
+              {
+                "strong": "After venous declot or reconstruction:"
+              },
+              " After hemostasis, apply a snug ACE wrap to the treated leg for at least 48 hours (local practice) if arterial perfusion is adequate. Check distal color, warmth, sensation, and perfusion; loosen and notify IR for new pain, numbness, coolness, or color change."
+            ]
           ]
         },
         {

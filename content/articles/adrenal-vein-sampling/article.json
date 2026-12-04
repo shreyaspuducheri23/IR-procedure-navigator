@@ -6,7 +6,7 @@
   "status": "complete",
   "bleedRisk": "low",
   "keywords": [],
-  "summary": "Adrenal venous sampling for lateralization of aldosterone secretion in surgically eligible primary hyperaldosteronism.",
+  "summary": "Adrenal venous sampling for aldosterone lateralization; selected cases assess autonomous cortisol secretion before surgical planning.",
   "lastReviewed": null,
   "provenance": [
     "Interventional Radiology Procedure Orders updated 4.15.26.pdf",
@@ -34,7 +34,13 @@
               "items": [
                 "Biochemically confirmed primary hyperaldosteronism.",
                 "Patient is a candidate for adrenalectomy.",
-                "Goal is to lateralize aldosterone secretion before operative planning."
+                "Goal is to lateralize aldosterone secretion before operative planning.",
+                [
+                  {
+                    "strong": "Selected cortisol workup:"
+                  },
+                  " AVS may help localize cortisol excess in mild autonomous cortisol secretion (MACS): modest cortisol overproduction by an adrenal nodule without classic Cushing syndrome features. Not a routine test for every MACS patient."
+                ]
               ]
             },
             {
@@ -118,6 +124,20 @@
           "title": "Pre-procedure orders",
           "blocks": [
             {
+              "type": "callout",
+              "variant": "note",
+              "title": "Cortisol sampling / MACS",
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    "For the unstimulated cortisol-workup protocol, do NOT give cosyntropin: it stimulates cortisol release and can obscure autonomous secretion. Confirm the indication before starting the aldosterone infusion orders.",
+                    "Use the endocrine cortisol-sampling plan for analytes and adequacy/lateralization criteria; the aldosterone/cortisol indices below are for primary aldosteronism, not MACS."
+                  ]
+                }
+              ]
+            },
+            {
               "type": "heading",
               "text": "Routine orders"
             },
@@ -128,7 +148,7 @@
                 "Vital signs per routine.",
                 "PIV placement.",
                 "Glucose POC.",
-                "250 mcg IV cosyntropin in 250 ml @ 50 mcg/hour to start 30-60 min prior to procedure. Lay flat after start of infusion.",
+                "Aldosterone protocol only: 250 mcg IV cosyntropin in 250 ml @ 50 mcg/hour to start 30-60 min prior to procedure. Lay flat after start of infusion. Do NOT give for the unstimulated cortisol/MACS workup.",
                 "E-Consult to Endocrinology: Adrenal Disorders - ask patient for consent.",
                 "Potassium"
               ]
@@ -318,6 +338,20 @@
           "id": "procedural-steps",
           "title": "Procedural steps",
           "blocks": [
+            {
+              "type": "callout",
+              "variant": "note",
+              "title": "Cortisol sampling / MACS",
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    "For the unstimulated cortisol-workup protocol, do NOT give cosyntropin: it stimulates cortisol release and can obscure autonomous secretion. Confirm the indication before starting the aldosterone infusion orders.",
+                    "Use the endocrine cortisol-sampling plan for analytes and adequacy/lateralization criteria; the aldosterone/cortisol indices below are for primary aldosteronism, not MACS."
+                  ]
+                }
+              ]
+            },
             {
               "type": "callout",
               "variant": "note",
@@ -689,7 +723,7 @@
             "Notify MD/LIP - IR",
             "No diet until lab results are back",
             "Tylenol 650 mg PRN",
-            "Continue cosyntropin and do not order diet until lab results are back and cleared by attending"
+            "If using the aldosterone stimulation protocol, continue cosyntropin. Do not order diet until lab results are back and cleared by attending"
           ]
         },
         {
@@ -710,7 +744,7 @@
           "title": "After lab results have returned",
           "items": [
             "Diet - Outpatient: order regular diet. Inpatient: notify primary team diet is okay.",
-            "Notify RN to turn off cosyntropin",
+            "If cosyntropin was used, notify RN to turn it off",
             "Restart antihypertensives",
             "Discharge order with medication reconciliation - 2 hours.",
             "After visit summary: .IRAVSVENOGRAM"

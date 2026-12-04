@@ -129,7 +129,7 @@
             {
               "type": "list",
               "items": [
-                "No labs are routinely ordered. No CBC is indicated.",
+                "No routine labs. Obtain a CBC if the patient is on active chemotherapy.",
                 "If the patient is on warfarin, order an INR. INR must be < 3."
               ]
             }
@@ -209,6 +209,12 @@
                     "strong": "Review imaging:"
                   },
                   " available studies for port location, catheter course, and suspected fracture; routine new imaging is not required."
+                ],
+                [
+                  {
+                    "strong": "Active chemotherapy:"
+                  },
+                  " Review CBC results before proceeding with port removal."
                 ],
                 [
                   {

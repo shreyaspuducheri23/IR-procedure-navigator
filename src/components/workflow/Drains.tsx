@@ -24,7 +24,7 @@ export function drainBlocks(id: string): Block[] {
     },
     "small-pigtail": {
       rows: [["Example", "Dawson-Mueller; ReSolve Mini"], ["Common sizes", "8.5 / 10.2 / 12 Fr Dawson-Mueller"], ["Lengths", "15 / 25 / 35 cm Dawson-Mueller"], ["Loop", "Tighter than a standard MPD"], ["Use", "Small/nondilated renal pelvis, small collection, gallbladder"]],
-      point: "Choose the loop to fit the cavity. Same French size can have a different pigtail diameter.",
+      point: "Dawson-Mueller pocket example: about 3 x 1 cm, if the loop and all side holes fit. Confirm on imaging; not a minimum size cutoff.",
       source: "https://www.cookmedical.com/products/ir_ultchc_webds/",
     },
     biliary: {

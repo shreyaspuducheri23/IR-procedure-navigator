@@ -334,7 +334,7 @@
                       {
                         "strong": "1. Confirm the plan:"
                       },
-                      " diagnostic versus therapeutic drainage, requested studies, and the intended volume."
+                      " diagnostic versus therapeutic drainage, requested studies, and the intended volume. Do not exceed 9 L per session (local practice)."
                     ],
                     [
                       {
@@ -390,7 +390,7 @@
                   "type": "list",
                   "items": [
                     "Ultrasound: curvilinear probe; linear probe with color Doppler; sterile cover and gel.",
-                    "Drainage system: 5 Fr Yueh catheter with 19G needle; 7 or 10 cm length.",
+                    "Drainage system: 5 Fr Yueh catheter with 19G needle (7 or 10 cm), or 7 Fr x 10 cm curved catheter.",
                     "Local anesthetic: lidocaine 1% (10 mg/mL); 10 mL syringe; 27-30G skin needle and 22G deep-infiltration needle.",
                     "Access: #11 blade; sterile gloves, drape, and skin prep.",
                     "Drainage: extension tubing, stopcock, vacuum bottles or gravity bag; specimen containers.",
@@ -423,6 +423,11 @@
                       "Thora-Para",
                       "5 Fr over 19G or 8 Fr over 18G",
                       "Dedicated drainage system; valved configurations available."
+                    ],
+                    [
+                      "Curved catheter",
+                      "7 Fr x 10 cm",
+                      "Therapeutic drainage."
                     ]
                   ]
                 },
@@ -473,7 +478,7 @@
                       {
                         "strong": "7. Collect and drain:"
                       },
-                      " collect diagnostic specimens first, then connect vacuum drainage or a gravity bag. Keep the catheter within free fluid, away from bowel; reassess with ultrasound as the pocket collapses. Stop suction for pain, dizziness, or lost flow and check the catheter position."
+                      " collect diagnostic specimens first, then connect vacuum drainage or a gravity bag. Keep the catheter within free fluid, away from bowel; reassess with ultrasound as the pocket collapses. Stop suction for pain, dizziness, or lost flow and check catheter position. Do not exceed 9 L per session (local practice). Large-volume drainage can reduce effective arterial blood volume and increase AKI risk."
                     ],
                     [
                       {

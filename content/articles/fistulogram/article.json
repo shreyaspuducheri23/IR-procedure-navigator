@@ -184,10 +184,30 @@
             {
               "type": "list",
               "items": [
-                "Access: AVF/AVG, side, inflow artery/outflow vein, creation date; prior intervention count, dates, and targets. Review prior imaging.",
-                "Current dysfunction: poor flow, high venous pressures, prolonged bleeding, cannulation difficulty, or arm swelling; check thrill/pulse and ultrasound patency.",
-                "Last dialysis: date, completed versus failed, and reason stopped; confirm next session/access needs.",
-                "Readiness: volume overload/dyspnea, BP, potassium and other significant lab abnormalities; urgent instability may require dialysis/stabilization before intervention."
+                [
+                  {
+                    "strong": "Access:"
+                  },
+                  " AVF/AVG, side, inflow artery/outflow vein, creation date; prior intervention count, dates, and targets. Review prior imaging."
+                ],
+                [
+                  {
+                    "strong": "Current dysfunction:"
+                  },
+                  " poor flow, high venous pressures, prolonged bleeding, cannulation difficulty, or arm swelling; check thrill/pulse and ultrasound patency."
+                ],
+                [
+                  {
+                    "strong": "Last dialysis:"
+                  },
+                  " date, completed versus failed, and reason stopped; confirm next session/access needs."
+                ],
+                [
+                  {
+                    "strong": "Readiness:"
+                  },
+                  " volume overload/dyspnea, BP, potassium and other significant lab abnormalities; urgent instability may require dialysis/stabilization before intervention."
+                ]
               ]
             }
           ]
@@ -394,8 +414,10 @@
                     "Access: 21G micropuncture needle, 0.018-inch microwire, 4-5 Fr transitional introducer; #11 blade.",
                     "Working access: short 5-6 Fr sheath; larger sheath for devices requiring it.",
                     "Directional catheter: 4-5 Fr Kumpe-shaped catheter.",
-                    "Wires: 0.035-inch angled Glidewire, 150-180 cm; 0.035-inch Bentson, Rosen, or Amplatz stiff.",
+                    "Wires: 0.035-inch angled Glidewire, 180 cm for crossing; Rosen or Amplatz support wire for balloon/stent delivery. Longer exchange wire when required by device length.",
                     "Angioplasty: balloon sized to reference vessel and lesion length; inflation device (Indeflator).",
+                    "Declot: alteplase (tPA), delivery syringes; plain balloon for maceration, aspiration/mechanical thrombectomy system and arterial-plug balloon when needed.",
+                    "Additional treatment: drug-coated balloon for selected prepared stenoses; appropriately sized self-expanding stent-graft and compatible delivery sheath.",
                     "Injection/flush: iodinated contrast, saline, syringes, tubing, stopcocks.",
                     "Hemostasis: manual compression or purse-string/retention suture; needle driver and dressing."
                   ]
@@ -472,8 +494,50 @@
                       {
                         "strong": "5. Cross the lesion:"
                       },
-                      " use an angled 0.035-inch Glidewire and 4-5 Fr Kumpe-shaped catheter. Advance the catheter beyond the stenosis and confirm intraluminal position before device delivery. Exchange to Bentson, Rosen, or Amplatz only if needed for support; retain a compatible wire that already works. Stop for unexplained resistance."
+                      " cross with an angled 0.035-inch Glidewire supported by a 4-5 Fr Kumpe catheter; advance the catheter beyond the obstruction and confirm intraluminal position. Exchange through the catheter to a 180 cm Rosen/Amplatz support wire for treatment, using a longer wire when device length requires it. Park the atraumatic tip in a patent central vein under fluoro; IVC purchase is an option when needed for support, not a mandatory destination. Avoid ventricular loops and ectopy. Use the support wire, not the crossing Glidewire, for the balloon/stent delivery setup described here."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Declot branch - when thrombus is present"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    [
+                      {
+                        "strong": "Establish outflow first:"
+                      },
+                      " cross the venous obstruction and confirm central runoff before mobilizing clot. Antegrade and retrograde sheaths may be needed to treat both venous outflow and the arterial plug. Do not declot an infected access."
                     ],
+                    [
+                      {
+                        "strong": "Deliver tPA into the clot:"
+                      },
+                      " case technique: alteplase in 2 mg increments through the sheath or catheter positioned within thrombus. Each additional dose requires attending direction; record cumulative dose and reassess bleeding risk. This is intraprocedural access declotting, not a Cathflo catheter-lock order."
+                    ],
+                    [
+                      {
+                        "strong": "Remove/macerate thrombus:"
+                      },
+                      " combine thrombolysis with aspiration or mechanical thrombectomy when needed. Plain-balloon inflation can macerate clot; after deflation, gentle short back-and-forth passes over the retained wire may help clear the treated segment. Do not drag a partly inflated angioplasty balloon or force clot into arterial inflow. Use a dedicated thrombectomy balloon for arterial-plug retrieval."
+                    ],
+                    [
+                      {
+                        "strong": "Treat the culprit stenosis:"
+                      },
+                      " clot clearance alone is not enough. Perform angioplasty of the underlying outflow/inflow lesion, then repeat venography for residual clot, vessel injury and restored runoff. Stent-graft placement treats a selected structural lesion, not thrombus itself."
+                    ]
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Angioplasty and selected stent-graft treatment"
+                },
+                {
+                  "type": "list",
+                  "items": [
                     [
                       {
                         "strong": "6. Perform angioplasty:"
@@ -495,7 +559,19 @@
                       {
                         "strong": "7. Assess the result:"
                       },
-                      " confirm improved caliber/flow, ideally <30% residual stenosis, and assess collaterals, recoil, dissection, and extravasation. Persistent waist during inflation suggests resistant stenosis; recurrent narrowing after deflation suggests recoil. Consider repeat/prolonged inflation, high-pressure or specialty balloon, or selected stent-graft treatment. Preserve future access options; bare-metal stents are not routine first-line treatment."
+                      " confirm improved caliber/flow, ideally <30% residual stenosis, and assess collaterals, recoil, dissection, and extravasation. Persistent waist suggests resistant stenosis: repeat/prolonged or high-pressure angioplasty. A drug-coated balloon may follow successful plain-balloon preparation in selected lesions; it does not replace mechanical opening or clot removal. Stent-graft treatment is selected for recoil, recurrent stenosis, in-stent restenosis or rupture, not an obligatory next step after a drug-coated balloon. Preserve future access options; bare-metal stents are not routine first-line treatment."
+                    ],
+                    [
+                      {
+                        "strong": "Stent-graft positioning:"
+                      },
+                      " measure reference diameter and lesion length. VIABAHN: oversize diameter by 5-20%; for an AVG venous-anastomotic lesion, size to the graft's inner diameter, not the larger outflow vein (6 mm graft -> 7 mm stent-graft, about 17% oversizing). Do not apply this percentage to all devices; use the selected stent-graft's sizing table. Preserve major outflow branches and the cannulation segment. Over the support wire, advance the constrained delivery system beyond the lesion, then gently pull back to align the deployment markers. Position before release; do not assume a deployed stent can be pulled back. Account for deployment direction and foreshortening."
+                    ],
+                    [
+                      {
+                        "strong": "Deploy and reimage:"
+                      },
+                      " hold wire purchase and release the stent-graft under fluoroscopy using its delivery mechanism. Post-dilate with a plain balloon when required, then fully deflate and withdraw over the wire. Repeat venography to assess expansion, residual stenosis, extravasation and central outflow; do not use a drug-coated balloon to deploy or expand a stent."
                     ],
                     [
                       {
@@ -561,6 +637,30 @@
                         "link": {
                           "text": "KDOQI: angioplasty technical success and clinically significant stenosis",
                           "href": "https://kidneyfoundation.cachefly.net/professionals/KDOQI/guideline_upHD_PD_VA/va_guide6.htm"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Alteplase 2 mg with balloon thrombectomy: published declot technique",
+                          "href": "https://pubmed.ncbi.nlm.nih.gov/21551024/"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "IN.PACT AV: vessel preparation and balloon limitations",
+                          "href": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190008C.pdf"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "link": {
+                          "text": "Covera stent-graft delivery and deployment",
+                          "href": "https://www.bd.com/en-us/products-and-solutions/products/product-families/covera-vascular-covered-stent"
                         }
                       }
                     ]
